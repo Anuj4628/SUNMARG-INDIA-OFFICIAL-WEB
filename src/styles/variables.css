@@ -1,0 +1,38 @@
+/*
+ * SUNMARG INDIA — Official Brand Design Tokens & CSS Variables
+ * Brand colors derived from the official SUNMARG INDIA logo:
+ * Orange, Deep Green, Yellow, and Blue.
+ */
+
+:root {
+  /* Official Brand Color Tokens */
+  --color-brand-orange: #ea580c;
+  --color-brand-orange-light: #f97316;
+  --color-brand-green: #0d6e2e;
+  --color-brand-green-dark: #084d1f;
+  --color-brand-yellow: #f59e0b;
+  --color-brand-blue: #0284c7;
+
+  /* Semantic Brand Aliases */
+  --color-brand-primary: var(--color-brand-green);
+  --color-brand-secondary: var(--color-brand-orange);
+  --color-brand-accent: var(--color-brand-blue);
+
+  /* Neutral Surface & Text Tokens */
+  --color-bg-base: #ffffff;
+  --color-bg-muted: #f8fafc;
+  --color-text-primary: #0f172a;
+  --color-text-secondary: #475569;
+  --color-border-subtle: #e2e8f0;
+
+  /* Typography Tokens */
+  --font-sans: 'Plus Jakarta Sans', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  --font-heading: 'Plus Jakarta Sans', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  --font-body: 'Manrope', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+
+  /* Layout & Spacing Conventions */
+  --container-max-width: 1280px;
+  --section-padding-y: 4rem;
+  --radius-card: 0.75rem;
+  --radius-button: 0.625rem;
+}

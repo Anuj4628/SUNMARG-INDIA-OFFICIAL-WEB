@@ -1,0 +1,44 @@
+import { Route, Routes } from 'react-router-dom';
+import { MainLayout } from '@/layouts/MainLayout';
+import { ROUTE_PATHS } from './routePaths';
+import { HomePage } from '@/pages/home/HomePage';
+import { AboutPage } from '@/pages/about/AboutPage';
+import { ServicesPage } from '@/pages/services/ServicesPage';
+import { ServiceDetailPage } from '@/pages/services/ServiceDetailPage';
+import { CertificationPage } from '@/pages/certification/CertificationPage';
+import { IsoCertificationPage } from '@/pages/certification/IsoCertificationPage';
+import { CeCertificationPage } from '@/pages/certification/CeCertificationPage';
+import { GstRegistrationPage } from '@/pages/certification/GstRegistrationPage';
+import { MsmeRegistrationPage } from '@/pages/certification/MsmeRegistrationPage';
+import { OtherCertificationsPage } from '@/pages/certification/OtherCertificationsPage';
+import { PortfolioPage } from '@/pages/portfolio/PortfolioPage';
+import { PortfolioDetailPage } from '@/pages/portfolio/PortfolioDetailPage';
+import { BlogPage } from '@/pages/blog/BlogPage';
+import { BlogDetailPage } from '@/pages/blog/BlogDetailPage';
+import { ContactPage } from '@/pages/contact/ContactPage';
+import { NotFoundPage } from '@/pages/not-found/NotFoundPage';
+
+export function AppRoutes() {
+  return (
+    <Routes>
+      <Route element={<MainLayout />}>
+        <Route path={ROUTE_PATHS.HOME} element={<HomePage />} />
+        <Route path={ROUTE_PATHS.ABOUT} element={<AboutPage />} />
+        <Route path={ROUTE_PATHS.SERVICES} element={<ServicesPage />} />
+        <Route path={ROUTE_PATHS.SERVICE_DETAIL} element={<ServiceDetailPage />} />
+        <Route path={ROUTE_PATHS.CERTIFICATION} element={<CertificationPage />} />
+        <Route path={ROUTE_PATHS.CERTIFICATION_ISO} element={<IsoCertificationPage />} />
+        <Route path={ROUTE_PATHS.CERTIFICATION_CE} element={<CeCertificationPage />} />
+        <Route path={ROUTE_PATHS.CERTIFICATION_GST} element={<GstRegistrationPage />} />
+        <Route path={ROUTE_PATHS.CERTIFICATION_MSME} element={<MsmeRegistrationPage />} />
+        <Route path={ROUTE_PATHS.CERTIFICATION_OTHER} element={<OtherCertificationsPage />} />
+        <Route path={ROUTE_PATHS.PORTFOLIO} element={<PortfolioPage />} />
+        <Route path={ROUTE_PATHS.PORTFOLIO_DETAIL} element={<PortfolioDetailPage />} />
+        <Route path={ROUTE_PATHS.BLOG} element={<BlogPage />} />
+        <Route path={ROUTE_PATHS.BLOG_DETAIL} element={<BlogDetailPage />} />
+        <Route path={ROUTE_PATHS.CONTACT} element={<ContactPage />} />
+        <Route path={ROUTE_PATHS.NOT_FOUND} element={<NotFoundPage />} />
+      </Route>
+    </Routes>
+  );
+}
