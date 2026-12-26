@@ -16,6 +16,8 @@ import { PortfolioDetailPage } from '@/pages/portfolio/PortfolioDetailPage';
 import { BlogPage } from '@/pages/blog/BlogPage';
 import { BlogDetailPage } from '@/pages/blog/BlogDetailPage';
 import { ContactPage } from '@/pages/contact/ContactPage';
+import { LocationServicePage } from '@/pages/locations/LocationServicePage';
+import { maharashtraLocationPages } from '@/data/locations/maharashtraLocationsData';
 import { NotFoundPage } from '@/pages/not-found/NotFoundPage';
 
 export function AppRoutes() {
@@ -37,6 +39,13 @@ export function AppRoutes() {
         <Route path={ROUTE_PATHS.BLOG} element={<BlogPage />} />
         <Route path={ROUTE_PATHS.BLOG_DETAIL} element={<BlogDetailPage />} />
         <Route path={ROUTE_PATHS.CONTACT} element={<ContactPage />} />
+        {maharashtraLocationPages.map((loc) => (
+          <Route
+            key={loc.slug}
+            path={loc.path}
+            element={<LocationServicePage slug={loc.slug} />}
+          />
+        ))}
         <Route path={ROUTE_PATHS.NOT_FOUND} element={<NotFoundPage />} />
       </Route>
     </Routes>

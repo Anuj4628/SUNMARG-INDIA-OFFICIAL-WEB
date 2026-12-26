@@ -21,6 +21,7 @@ import { Footer } from '@/components/home/Footer';
 import { servicesData } from '@/data/services/servicesData';
 import { siteConfig } from '@/config/site.config';
 import { ROUTE_PATHS } from '@/routes/routePaths';
+import { maharashtraLocationPages } from '@/data/locations/maharashtraLocationsData';
 import {
   buildBreadcrumbSchema,
   buildOrganizationSchema,
@@ -296,6 +297,41 @@ export function ServicesPage() {
                     {item.description}
                   </p>
                 </div>
+              ))}
+            </div>
+          </div>
+        </section>
+
+        {/* 3.5 REGIONAL SERVICE COVERAGE ACROSS MAHARASHTRA */}
+        <section className="border-t border-[#0A5424]/10 bg-[#FAF9F5] py-14 sm:py-16">
+          <div className="mx-auto w-[93%] sm:w-[94%] max-w-[1720px]">
+            <div className="max-w-2xl">
+              <p className="font-heading text-xs font-extrabold uppercase tracking-[0.18em] text-[#0A5424]">
+                Regional Coverage
+              </p>
+              <h2 className="mt-2 font-heading text-2xl sm:text-3xl font-extrabold tracking-tight text-[#062E14]">
+                Serving Businesses Across Mumbai &amp; Maharashtra
+              </h2>
+              <p className="mt-2 text-sm sm:text-base text-[#1D3B28]/80">
+                From our Girgaon, South Mumbai office, we deliver website development, SEO, and
+                digital marketing solutions to businesses across these commercial hubs:
+              </p>
+            </div>
+            <div className="mt-6 grid grid-cols-1 gap-3 sm:grid-cols-2 lg:grid-cols-4">
+              {maharashtraLocationPages.map((loc) => (
+                <Link
+                  key={loc.slug}
+                  to={loc.path}
+                  className="group flex items-center justify-between border border-[#0A5424]/15 bg-white px-4 py-3 text-sm font-bold text-[#062E14] transition-colors hover:border-[#0A5424] hover:bg-[#094C21] hover:text-white"
+                >
+                  <span>
+                    {loc.serviceFocus} — {loc.location}
+                  </span>
+                  <ArrowRight
+                    className="h-4 w-4 shrink-0 text-[#0A5424] transition-transform group-hover:translate-x-0.5 group-hover:text-[#86EFAC]"
+                    aria-hidden="true"
+                  />
+                </Link>
               ))}
             </div>
           </div>

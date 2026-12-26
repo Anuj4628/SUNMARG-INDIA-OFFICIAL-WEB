@@ -1,17 +1,74 @@
-import { ArrowUpRight, Clock, Mail, MapPin, Phone } from 'lucide-react';
+import {
+  Briefcase,
+  Clock,
+  Headphones,
+  Mail,
+  MapPin,
+  MessageCircle,
+} from 'lucide-react';
 import { contactDetails } from '@/data/contact/contactData';
 
 export function ContactInfoCards() {
+  const cards = [
+    {
+      title: 'Sales Inquiry',
+      subtitle: 'Project & Service Enquiries',
+      value: contactDetails.phones[0].display,
+      href: contactDetails.phones[0].href,
+      Icon: Briefcase,
+    },
+    {
+      title: 'Technical Support',
+      subtitle: 'Hosting, Email & Assistance',
+      value: contactDetails.phones[1].display,
+      href: contactDetails.phones[1].href,
+      Icon: Headphones,
+    },
+    {
+      title: 'Email Us',
+      subtitle: 'Direct Business Correspondence',
+      value: contactDetails.email,
+      href: `mailto:${contactDetails.email}`,
+      Icon: Mail,
+    },
+    {
+      title: 'WhatsApp Desk',
+      subtitle: 'Quick Consultation & Chat',
+      value: 'Chat on WhatsApp',
+      href: contactDetails.whatsapp,
+      external: true,
+      Icon: MessageCircle,
+    },
+    {
+      title: 'Registered Office',
+      subtitle: 'Khetwadi, Girgaon, South Mumbai',
+      value: 'Get Directions',
+      href: contactDetails.directionsUrl,
+      external: true,
+      Icon: MapPin,
+    },
+    {
+      title: 'Business Hours',
+      subtitle: 'Scheduled Consultations',
+      value:
+        contactDetails.businessHours.length > 0
+          ? contactDetails.businessHours.map((r) => `${r.day}: ${r.time}`).join(' | ')
+          : 'Book an Enquiry',
+      href: '#enquiry-section',
+      Icon: Clock,
+    },
+  ];
+
   return (
     <section
       aria-labelledby="contact-info-heading"
-      className="bg-[#E6F1EA] py-14 sm:py-18 lg:py-20 text-[#062E14]"
+      className="bg-[#FAF9F5] py-14 sm:py-18 lg:py-20 text-[#062E14]"
     >
       <div className="mx-auto w-[93%] sm:w-[94%] max-w-[1720px]">
-        <div className="mb-10 max-w-2xl space-y-2.5">
+        <div className="mb-10 text-center max-w-2xl mx-auto space-y-2.5">
           <h2
             id="contact-info-heading"
-            className="font-heading text-[30px] sm:text-[38px] lg:text-[44px] font-extrabold leading-[1.06] tracking-[-0.025em] text-[#062E14]"
+            className="font-heading text-[30px] sm:text-[38px] lg:text-[42px] font-extrabold leading-[1.06] tracking-[-0.025em] text-[#062E14]"
           >
             {contactDetails.heading}
           </h2>
@@ -23,121 +80,35 @@ export function ContactInfoCards() {
           </p>
         </div>
 
-        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5">
-          {/* Card 1 – Visit Our Office */}
-          <div className="flex flex-col justify-between rounded-xl border border-[#0A5424]/15 bg-white p-6 transition-all duration-300 hover:-translate-y-1 hover:border-[#0A5424]/40">
-            <div>
-              <span className="inline-flex h-11 w-11 items-center justify-center rounded-lg bg-[#E6F1EA] text-[#0A5424] mb-4">
-                <MapPin className="h-5 w-5" aria-hidden="true" />
+        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+          {cards.map(({ title, subtitle, value, href, external, Icon }) => (
+            <a
+              key={title}
+              href={href}
+              target={external ? '_blank' : undefined}
+              rel={external ? 'noopener noreferrer' : undefined}
+              className="group flex flex-col items-center justify-center rounded-xl border border-[#0A5424]/10 bg-white p-8 text-center shadow-[0_10px_35px_-12px_rgba(6,46,20,0.1)] transition-all duration-300 hover:-translate-y-1 hover:border-[#0A5424]/30 hover:shadow-[0_18px_45px_-12px_rgba(6,46,20,0.18)]"
+            >
+              <span className="mb-5 inline-flex h-14 w-14 items-center justify-center rounded-full bg-[#0A5424] text-white transition-colors duration-300 group-hover:bg-[#EA580C]">
+                <Icon className="h-6 w-6" aria-hidden="true" />
               </span>
-              <h3 className="font-heading text-lg font-extrabold text-[#062E14]">
-                Visit Our Office
+
+              <h3 className="font-heading text-[18px] sm:text-[19px] font-extrabold text-[#062E14]">
+                {title}
               </h3>
+
               <p
                 style={{ fontFamily: 'var(--font-body)' }}
-                className="mt-2.5 text-[14px] leading-[1.6] text-[#1D3B28]/85 font-medium"
+                className="mt-1.5 text-[14px] font-medium text-[#1D3B28]/75"
               >
-                {contactDetails.address}
+                {subtitle}
               </p>
-            </div>
-            <a
-              href={contactDetails.directionsUrl}
-              target="_blank"
-              rel="noopener noreferrer"
-              className="mt-5 inline-flex items-center gap-1.5 font-heading text-xs font-extrabold uppercase tracking-[0.12em] text-[#0A5424] hover:text-[#EA580C]"
-            >
-              <span>Get Directions</span>
-              <ArrowUpRight className="h-3.5 w-3.5" aria-hidden="true" />
-            </a>
-          </div>
 
-          {/* Card 2 – Call Us */}
-          <div className="flex flex-col justify-between rounded-xl border border-[#0A5424]/15 bg-white p-6 transition-all duration-300 hover:-translate-y-1 hover:border-[#0A5424]/40">
-            <div>
-              <span className="inline-flex h-11 w-11 items-center justify-center rounded-lg bg-[#E6F1EA] text-[#0A5424] mb-4">
-                <Phone className="h-5 w-5" aria-hidden="true" />
+              <span className="mt-2 font-heading text-[15px] font-extrabold text-[#062E14] transition-colors group-hover:text-[#0A5424]">
+                {value}
               </span>
-              <h3 className="font-heading text-lg font-extrabold text-[#062E14]">
-                Call Us
-              </h3>
-              <div className="mt-3 space-y-2.5">
-                {contactDetails.phones.map((phone) => (
-                  <a
-                    key={phone.display}
-                    href={phone.href}
-                    className="block font-heading text-[15.5px] font-bold text-[#062E14] transition-colors hover:text-[#EA580C]"
-                  >
-                    {phone.display}
-                  </a>
-                ))}
-              </div>
-            </div>
-            <span className="mt-5 font-heading text-xs font-bold uppercase tracking-[0.12em] text-[#0A5424]/70">
-              Tap number to call directly
-            </span>
-          </div>
-
-          {/* Card 3 – Email Us */}
-          <div className="flex flex-col justify-between rounded-xl border border-[#0A5424]/15 bg-white p-6 transition-all duration-300 hover:-translate-y-1 hover:border-[#0A5424]/40">
-            <div>
-              <span className="inline-flex h-11 w-11 items-center justify-center rounded-lg bg-[#E6F1EA] text-[#0A5424] mb-4">
-                <Mail className="h-5 w-5" aria-hidden="true" />
-              </span>
-              <h3 className="font-heading text-lg font-extrabold text-[#062E14]">
-                Email Us
-              </h3>
-              <a
-                href={`mailto:${contactDetails.email}`}
-                className="mt-3 block break-all font-heading text-[15.5px] font-bold text-[#062E14] transition-colors hover:text-[#EA580C]"
-              >
-                {contactDetails.email}
-              </a>
-            </div>
-            <a
-              href={`mailto:${contactDetails.email}`}
-              className="mt-5 inline-flex items-center gap-1.5 font-heading text-xs font-extrabold uppercase tracking-[0.12em] text-[#0A5424] hover:text-[#EA580C]"
-            >
-              <span>Send an Email</span>
-              <ArrowUpRight className="h-3.5 w-3.5" aria-hidden="true" />
             </a>
-          </div>
-
-          {/* Card 4 – Business Hours (Configurable) */}
-          <div className="flex flex-col justify-between rounded-xl border border-[#0A5424]/15 bg-white p-6 transition-all duration-300 hover:-translate-y-1 hover:border-[#0A5424]/40">
-            <div>
-              <span className="inline-flex h-11 w-11 items-center justify-center rounded-lg bg-[#E6F1EA] text-[#0A5424] mb-4">
-                <Clock className="h-5 w-5" aria-hidden="true" />
-              </span>
-              <h3 className="font-heading text-lg font-extrabold text-[#062E14]">
-                Business Hours
-              </h3>
-              {contactDetails.businessHours.length > 0 ? (
-                <ul className="mt-3 space-y-1.5 text-[14px] font-medium text-[#1D3B28]/85">
-                  {contactDetails.businessHours.map((row) => (
-                    <li key={row.day} className="flex justify-between gap-2">
-                      <span>{row.day}</span>
-                      <span className="font-bold text-[#062E14]">{row.time}</span>
-                    </li>
-                  ))}
-                </ul>
-              ) : (
-                <p
-                  style={{ fontFamily: 'var(--font-body)' }}
-                  className="mt-2.5 text-[14px] leading-[1.6] text-[#1D3B28]/85 font-medium"
-                >
-                  Available for scheduled consultations and enquiries by phone,
-                  email, or office appointment.
-                </p>
-              )}
-            </div>
-            <a
-              href="#enquiry-section"
-              className="mt-5 inline-flex items-center gap-1.5 font-heading text-xs font-extrabold uppercase tracking-[0.12em] text-[#0A5424] hover:text-[#EA580C]"
-            >
-              <span>Book Consultation</span>
-              <ArrowUpRight className="h-3.5 w-3.5" aria-hidden="true" />
-            </a>
-          </div>
+          ))}
         </div>
       </div>
     </section>

@@ -173,10 +173,10 @@ export function SlideTwoLayout({ slide, reducedMotion }) {
           </span>
         </div>
 
-        <h1 className="s2-stagger font-heading text-[30px] sm:text-[40px] lg:text-[44px] xl:text-[54px] font-extrabold uppercase leading-[0.98] tracking-[-0.03em] text-slate-950">
+        <h2 className="s2-stagger font-heading text-[30px] sm:text-[40px] lg:text-[44px] xl:text-[54px] font-extrabold uppercase leading-[0.98] tracking-[-0.03em] text-slate-950">
           <span className="block">{slide.headline.main}</span>
           <span className="block text-[#0A5424] mt-1">{slide.headline.highlight}</span>
-        </h1>
+        </h2>
 
         <p
           style={{ fontFamily: 'var(--font-body)' }}
@@ -256,10 +256,10 @@ export function SlideThreeLayout({ slide, reducedMotion }) {
         </div>
 
         <div className="s3-stagger border-y border-white/25 py-6 sm:py-8">
-          <h1 className="font-heading text-[34px] sm:text-[50px] lg:text-[62px] xl:text-[74px] font-extrabold uppercase leading-[0.98] tracking-[-0.03em] text-white">
+          <h2 className="font-heading text-[34px] sm:text-[50px] lg:text-[62px] xl:text-[74px] font-extrabold uppercase leading-[0.98] tracking-[-0.03em] text-white">
             <span className="text-[#FDE68A] block sm:inline">{slide.headline.highlight} </span>
             <span className="block sm:inline">{slide.headline.main}</span>
-          </h1>
+          </h2>
         </div>
 
         <p
@@ -358,10 +358,10 @@ export function SlideFourLayout({ slide, reducedMotion }) {
             </span>
           </div>
 
-          <h1 className="s4-stagger font-heading text-[30px] sm:text-[42px] lg:text-[48px] xl:text-[56px] 2xl:text-[62px] font-extrabold uppercase leading-[0.98] tracking-[-0.03em] text-white">
+          <h2 className="s4-stagger font-heading text-[30px] sm:text-[42px] lg:text-[48px] xl:text-[56px] 2xl:text-[62px] font-extrabold uppercase leading-[0.98] tracking-[-0.03em] text-white">
             <span className="block">{slide.headline.main}</span>
             <span className="block text-[#FDE68A] mt-1">{slide.headline.highlight}</span>
-          </h1>
+          </h2>
 
           <p
             style={{ fontFamily: 'var(--font-body)' }}
