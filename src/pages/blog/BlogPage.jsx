@@ -1,4 +1,4 @@
-import { useMemo, useState } from 'react';
+import { useEffect, useMemo, useState } from 'react';
 import { Link } from 'react-router-dom';
 import { ArrowRight, BookOpen, Calendar, Clock, RotateCcw, Search, X } from 'lucide-react';
 import { SeoHead } from '@/components/seo/SeoHead';
@@ -6,10 +6,12 @@ import { Footer } from '@/components/home/Footer';
 import { BlogCard } from '@/components/blog/BlogCard';
 import { BLOG_CATEGORIES } from '@/data/blog/blogCategories';
 import {
-  blogArticles,
-  featuredBlogArticle,
+  blogArticles as staticBlogArticles,
+  featuredBlogArticle as staticFeaturedArticle,
   formatBlogDate,
 } from '@/data/blog/blogData';
+import { phpCmsApi } from '@/services/phpCmsApi';
+import { normalizePublicBlog } from '@/utils/normalizeBlog';
 import { ROUTE_PATHS } from '@/routes/routePaths';
 import { seoConfig } from '@/seo/seoConfig';
 import {
@@ -20,13 +22,44 @@ import {
 export function BlogPage() {
   const [selectedCategory, setSelectedCategory] = useState('All Articles');
   const [searchQuery, setSearchQuery] = useState('');
+  const [articles, setArticles] = useState(staticBlogArticles);
+  const [categories, setCategories] = useState(BLOG_CATEGORIES);
+
+  useEffect(() => {
+    let active = true;
+    phpCmsApi
+      .listBlogs({ scope: 'public' })
+      .then((res) => {
+        if (!active) return;
+        if (Array.isArray(res?.blogs)) {
+          setArticles(res.blogs.map(normalizePublicBlog).filter(Boolean));
+        }
+        if (Array.isArray(res?.categories) && res.categories.length > 0) {
+          setCategories([
+            'All Articles',
+            ...res.categories.map((c) => (typeof c === 'string' ? c : c.name)).filter(Boolean),
+          ]);
+        }
+      })
+      .catch(() => {
+        // Keep static blogArticles fallback when PHP/SQLite API is unavailable (e.g. Vite dev/prerender)
+      });
+    return () => {
+      active = false;
+    };
+  }, []);
+
+  const featuredBlogArticle = useMemo(
+    () => articles.find((a) => a.featured) || articles[0] || staticFeaturedArticle,
+    [articles],
+  );
 
   const normalizedQuery = searchQuery.trim().toLowerCase();
   const isDefaultView =
     selectedCategory === 'All Articles' && normalizedQuery.length === 0;
 
   const filteredArticles = useMemo(() => {
-    return blogArticles.filter((article) => {
+    return articles.filter((article) => {
       const matchesCategory =
         selectedCategory === 'All Articles' ||
         article.category === selectedCategory;
@@ -46,7 +79,7 @@ export function BlogPage() {
 
       return haystack.includes(normalizedQuery);
     });
-  }, [selectedCategory, normalizedQuery]);
+  }, [articles, selectedCategory, normalizedQuery]);
 
   const gridArticles = useMemo(() => {
     if (isDefaultView && featuredBlogArticle) {
@@ -144,7 +177,7 @@ export function BlogPage() {
             aria-label="Filter articles by category"
             className="mt-7 flex flex-wrap items-center gap-2"
           >
-            {BLOG_CATEGORIES.map((category) => {
+            {categories.map((category) => {
               const isActive = selectedCategory === category;
               return (
                 <button

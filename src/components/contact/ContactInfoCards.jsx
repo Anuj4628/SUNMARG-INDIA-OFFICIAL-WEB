@@ -8,13 +8,28 @@ import {
 } from 'lucide-react';
 import { contactDetails } from '@/data/contact/contactData';
 
-export function ContactInfoCards() {
+export function ContactInfoCards({ settings = null }) {
+  const primaryPhone = settings?.company_phone || contactDetails.phones[0].display;
+  const primaryPhoneHref = `tel:${primaryPhone.replace(/[^\d+]/g, '')}`;
+  const emailAddress = settings?.email || contactDetails.email;
+  const whatsappNumber = (settings?.whatsapp_number || '').replace(/\D/g, '');
+  const whatsappHref = whatsappNumber
+    ? `https://wa.me/${whatsappNumber}`
+    : contactDetails.whatsapp;
+  const officeAddress = settings?.office_address || 'Khetwadi, Girgaon, South Mumbai';
+  const mapsHref = settings?.google_maps_url || contactDetails.directionsUrl;
+  const hoursDisplay =
+    settings?.business_hours ||
+    (contactDetails.businessHours.length > 0
+      ? contactDetails.businessHours.map((r) => `${r.day}: ${r.time}`).join(' | ')
+      : 'Book an Enquiry');
+
   const cards = [
     {
       title: 'Sales Inquiry',
       subtitle: 'Project & Service Enquiries',
-      value: contactDetails.phones[0].display,
-      href: contactDetails.phones[0].href,
+      value: primaryPhone,
+      href: primaryPhoneHref,
       Icon: Briefcase,
     },
     {
@@ -27,33 +42,30 @@ export function ContactInfoCards() {
     {
       title: 'Email Us',
       subtitle: 'Direct Business Correspondence',
-      value: contactDetails.email,
-      href: `mailto:${contactDetails.email}`,
+      value: emailAddress,
+      href: `mailto:${emailAddress}`,
       Icon: Mail,
     },
     {
       title: 'WhatsApp Desk',
       subtitle: 'Quick Consultation & Chat',
       value: 'Chat on WhatsApp',
-      href: contactDetails.whatsapp,
+      href: whatsappHref,
       external: true,
       Icon: MessageCircle,
     },
     {
       title: 'Registered Office',
-      subtitle: 'Khetwadi, Girgaon, South Mumbai',
+      subtitle: officeAddress,
       value: 'Get Directions',
-      href: contactDetails.directionsUrl,
+      href: mapsHref,
       external: true,
       Icon: MapPin,
     },
     {
       title: 'Business Hours',
       subtitle: 'Scheduled Consultations',
-      value:
-        contactDetails.businessHours.length > 0
-          ? contactDetails.businessHours.map((r) => `${r.day}: ${r.time}`).join(' | ')
-          : 'Book an Enquiry',
+      value: hoursDisplay,
       href: '#enquiry-section',
       Icon: Clock,
     },

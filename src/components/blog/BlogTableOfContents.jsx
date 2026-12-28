@@ -49,7 +49,7 @@ export function BlogTableOfContents({ items = [] }) {
                     onClick={(e) => handleScrollTo(e, item.id)}
                     className="block text-[#3D5245] transition-colors hover:text-[#0A5424]"
                   >
-                    {item.text}
+                    {item.text || item.title}
                   </a>
                 </li>
               ))}
@@ -76,7 +76,7 @@ export function BlogTableOfContents({ items = [] }) {
                       item.level === 2 ? 'font-semibold text-[#062E14]' : 'text-[#4A6254]'
                     }`}
                   >
-                    {item.text}
+                    {item.text || item.title}
                   </a>
                 </li>
               ))}

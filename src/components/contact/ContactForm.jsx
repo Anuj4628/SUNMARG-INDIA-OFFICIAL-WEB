@@ -8,6 +8,7 @@ import {
   MessageCircle,
 } from 'lucide-react';
 import { contactDetails, enquiryServices } from '@/data/contact/contactData';
+import { phpCmsApi } from '@/services/phpCmsApi';
 
 const INITIAL_FORM = {
   fullName: '',
@@ -15,6 +16,7 @@ const INITIAL_FORM = {
   email: '',
   service: enquiryServices[0],
   message: '',
+  companyWebsite: '',
 };
 
 export function ContactForm() {
@@ -22,8 +24,6 @@ export function ContactForm() {
   const [errors, setErrors] = useState({});
   const [status, setStatus] = useState('idle'); // 'idle' | 'submitting' | 'success' | 'handoff' | 'error'
   const [serverError, setServerError] = useState('');
-
-  const endpoint = import.meta.env.VITE_CONTACT_FORM_ENDPOINT || '';
 
   const validate = () => {
     const nextErrors = {};
@@ -66,29 +66,28 @@ export function ContactForm() {
       return;
     }
 
-    if (!endpoint) {
-      // No backend endpoint is configured yet — provide honest direct email/WhatsApp handoff without faking server delivery.
-      setStatus('handoff');
-      return;
-    }
-
     setStatus('submitting');
     try {
-      const response = await fetch(endpoint, {
-        method: 'POST',
-        headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify(formData),
+      await phpCmsApi.submitEnquiry({
+        fullName: formData.fullName,
+        phone: formData.phone,
+        email: formData.email,
+        service: formData.service,
+        message: formData.message,
+        companyWebsite: formData.companyWebsite,
+        sourcePage: typeof window !== 'undefined' ? window.location.pathname : '/contact',
       });
-
-      if (!response.ok) {
-        throw new Error('Unable to submit your enquiry right now.');
-      }
 
       setStatus('success');
       setFormData(INITIAL_FORM);
     } catch (err) {
-      setStatus('error');
-      setServerError(err.message || 'Something went wrong. Please try again or call us directly.');
+      // If server returned a validation or rate-limit message, show it directly; otherwise provide email/WhatsApp handoff
+      if (err?.status === 400 || err?.status === 429) {
+        setStatus('error');
+        setServerError(err.message || 'Please check your enquiry details and try again.');
+      } else {
+        setStatus('handoff');
+      }
     }
   };
 
@@ -174,6 +173,19 @@ export function ContactForm() {
       )}
 
       <form onSubmit={handleSubmit} noValidate className="space-y-4">
+        {/* Honeypot anti-spam field */}
+        <div className="hidden" aria-hidden="true">
+          <label htmlFor="companyWebsite">Company Website</label>
+          <input
+            id="companyWebsite"
+            name="companyWebsite"
+            type="text"
+            tabIndex={-1}
+            autoComplete="off"
+            value={formData.companyWebsite}
+            onChange={handleChange}
+          />
+        </div>
         <div>
           <label
             htmlFor="fullName"

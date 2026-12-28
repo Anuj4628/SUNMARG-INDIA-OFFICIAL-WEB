@@ -1,12 +1,12 @@
-import domainHeroImg from '@/assets/images/services/domain-registration/domain-registration-hero.webp';
-import hostingHeroImg from '@/assets/images/services/web-hosting/web-hosting-hero.webp';
-import emailHeroImg from '@/assets/images/services/email-hosting/email-hosting-hero.webp';
-import isoHeroImg from '@/assets/images/services/iso-certification/iso-certification-hero.webp';
+import domainHeroImg from '@/assets/services img2/Domain Registration-50kb.webp';
+import hostingHeroImg from '@/assets/services img2/Web hosting-50kb.webp';
+import emailHeroImg from '@/assets/services img2/email hosting-50kb.webp';
+import isoHeroImg from '@/assets/services img2/iso certification-50kb.webp';
 import webDevHeroImg from '@/assets/images/services/website-development/website-development-hero.webp';
-import seoHeroImg from '@/assets/images/services/seo-services/seo-services-hero.webp';
-import socialHeroImg from '@/assets/images/services/social-media-marketing/social-media-hero.webp';
-import workspaceHeroImg from '@/assets/images/services/google-workspace/google-workspace-hero.webp';
-import adsHeroImg from '@/assets/images/services/google-ads/google-ads-hero.webp';
+import seoHeroImg from '@/assets/services img2/seo services-50kb (1).jpg';
+import socialHeroImg from '@/assets/services img2/Social Media Marketing-100kb.webp';
+import workspaceHeroImg from '@/assets/services img2/Google Workspace-75kb.webp';
+import adsHeroImg from '@/assets/services img2/google ad word (1).webp';
 
 export const SERVICE_SLUGS = [
   'domain-registration',

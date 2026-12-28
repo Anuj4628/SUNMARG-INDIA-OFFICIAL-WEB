@@ -161,6 +161,71 @@ export function BlogContentRenderer({ article }) {
                 );
               }
 
+              if (block.type === 'image' && block.src) {
+                return (
+                  <figure
+                    key={index}
+                    className="my-6 overflow-hidden rounded-xl border border-[#0A5424]/15 bg-white shadow-sm"
+                  >
+                    <img
+                      src={block.src}
+                      alt={block.alt || article.title}
+                      loading="lazy"
+                      className="w-full object-cover"
+                    />
+                    {block.caption && (
+                      <figcaption className="border-t border-[#0A5424]/10 bg-[#FAF9F5] px-4 py-2.5 text-xs font-medium text-[#4A6254]">
+                        {block.caption}
+                      </figcaption>
+                    )}
+                  </figure>
+                );
+              }
+
+              if (block.type === 'quote' && block.text) {
+                return (
+                  <blockquote
+                    key={index}
+                    className="my-6 rounded-r-xl border-l-4 border-[#0A5424] bg-[#E6F1EA]/50 px-5 py-4 text-[#062E14] italic"
+                  >
+                    <p className="text-[16px] leading-relaxed font-medium">&ldquo;{block.text}&rdquo;</p>
+                    {block.author && (
+                      <footer className="mt-2 text-xs font-bold tracking-wide text-[#0A5424] not-italic uppercase">
+                        &mdash; {block.author}
+                      </footer>
+                    )}
+                  </blockquote>
+                );
+              }
+
+              if (block.type === 'link' && block.href) {
+                const isExternal = /^https?:\/\//i.test(block.href);
+                if (isExternal) {
+                  return (
+                    <p key={index}>
+                      <a
+                        href={block.href}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="font-semibold text-[#0A5424] underline decoration-[#0A5424]/40 underline-offset-4 hover:text-[#EA580C]"
+                      >
+                        {block.label || block.href}
+                      </a>
+                    </p>
+                  );
+                }
+                return (
+                  <p key={index}>
+                    <Link
+                      to={block.href}
+                      className="font-semibold text-[#0A5424] underline decoration-[#0A5424]/40 underline-offset-4 hover:text-[#EA580C]"
+                    >
+                      {block.label || block.href}
+                    </Link>
+                  </p>
+                );
+              }
+
               return null;
             })}
           </section>

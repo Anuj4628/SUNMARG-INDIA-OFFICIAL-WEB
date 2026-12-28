@@ -5,6 +5,7 @@ node_modules/
 dist/
 dist-ssr/
 *.local
+*.zip
 
 # Environment files (never commit real IDs or secrets)
 .env

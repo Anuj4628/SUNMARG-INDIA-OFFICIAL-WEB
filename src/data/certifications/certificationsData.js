@@ -1,4 +1,7 @@
-import isoHeroImg from '@/assets/images/services/iso-certification/iso-certification-hero.webp';
+import isoCertImg from '@/assets/images/certifications/iso-certification.webp';
+import ceCertImg from '@/assets/images/certifications/ce-certification.webp';
+import msmeCertImg from '@/assets/images/certifications/msme-registration.webp';
+import gstCertImg from '@/assets/images/certifications/gst-registration.webp';
 import manufacturingImg from '@/assets/images/industries/manufacturing.webp';
 import corporateImg from '@/assets/images/industries/corporate.webp';
 import engineeringImg from '@/assets/images/industries/engineering.webp';
@@ -11,10 +14,10 @@ import { ROUTE_PATHS } from '@/routes/routePaths';
 export const certificationImages = {
   overviewHero: slide4Img,
   overviewIntro: corporateImg,
-  isoHero: isoHeroImg,
-  ceHero: manufacturingImg,
-  gstHero: corporateImg,
-  msmeHero: engineeringImg,
+  isoHero: isoCertImg,
+  ceHero: ceCertImg,
+  gstHero: gstCertImg,
+  msmeHero: msmeCertImg,
   otherHero: healthcareImg,
   industryManufacturing: manufacturingImg,
   industryEngineering: engineeringImg,
@@ -64,7 +67,7 @@ export const certificationOverviewData = {
       description:
         'Preparation, documentation, and audit coordination for ISO 9001, 14001, 22000, 27001, 45001, 50001, and 13485.',
       to: ROUTE_PATHS.CERTIFICATION_ISO,
-      image: isoHeroImg,
+      image: isoCertImg,
       iconKey: 'shield',
     },
     {
@@ -72,7 +75,7 @@ export const certificationOverviewData = {
       description:
         'Conformity assessment guidance and technical file preparation for European market access.',
       to: ROUTE_PATHS.CERTIFICATION_CE,
-      image: manufacturingImg,
+      image: ceCertImg,
       iconKey: 'badge',
     },
     {
@@ -80,7 +83,7 @@ export const certificationOverviewData = {
       description:
         'End-to-end documentation and filing support for Goods & Services Tax registration.',
       to: ROUTE_PATHS.CERTIFICATION_GST,
-      image: corporateImg,
+      image: gstCertImg,
       iconKey: 'file',
     },
     {
@@ -88,7 +91,7 @@ export const certificationOverviewData = {
       description:
         'Guided online Udyam Registration for micro, small, and medium enterprises in India.',
       to: ROUTE_PATHS.CERTIFICATION_MSME,
-      image: engineeringImg,
+      image: msmeCertImg,
       iconKey: 'building',
     },
     {

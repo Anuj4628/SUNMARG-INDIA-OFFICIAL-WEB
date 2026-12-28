@@ -6,6 +6,10 @@
   "scripts": {
     "dev": "vite",
     "build": "vite build",
+    "sync-sitemap": "node scripts/sync-sitemap.mjs",
+    "prerender": "node scripts/prerender-dist.mjs",
+    "validate-seo": "node scripts/validate-seo.mjs",
+    "build:cpanel": "npm run sync-sitemap && npm run build && npm run prerender && npm run validate-seo",
     "lint": "eslint .",
     "preview": "vite preview"
   },

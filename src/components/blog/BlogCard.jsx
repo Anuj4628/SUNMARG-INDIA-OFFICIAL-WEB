@@ -9,13 +9,19 @@ export function BlogCard({ article }) {
     <article className="group relative flex h-full flex-col overflow-hidden rounded-2xl border border-[#0A5424]/12 bg-white shadow-[0_6px_24px_-10px_rgba(6,46,20,0.08)] transition-all duration-300 hover:-translate-y-1 hover:border-[#0A5424]/30 hover:shadow-[0_18px_38px_-12px_rgba(6,46,20,0.14)]">
       {/* 16:9 Cover Image */}
       <div className="relative aspect-video w-full overflow-hidden bg-[#E6F1EA]">
-        <img
-          src={article.featuredImage.src}
-          alt={article.featuredImage.alt}
-          loading="lazy"
-          decoding="async"
-          className="h-full w-full object-cover transition-transform duration-500 ease-out group-hover:scale-[1.03]"
-        />
+        {article.featuredImage?.src ? (
+          <img
+            src={article.featuredImage.src}
+            alt={article.featuredImage.alt || article.title}
+            loading="lazy"
+            decoding="async"
+            className="h-full w-full object-cover transition-transform duration-500 ease-out group-hover:scale-[1.03]"
+          />
+        ) : (
+          <div className="flex h-full w-full items-center justify-center text-xs font-bold tracking-wider text-[#0A5424]/50 uppercase">
+            SUNMARG INDIA
+          </div>
+        )}
       </div>
 
       {/* Card Content */}

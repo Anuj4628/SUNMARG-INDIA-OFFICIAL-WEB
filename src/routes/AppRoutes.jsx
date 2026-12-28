@@ -1,4 +1,5 @@
-import { Route, Routes } from 'react-router-dom';
+import { lazy, Suspense } from 'react';
+import { Navigate, Outlet, Route, Routes } from 'react-router-dom';
 import { MainLayout } from '@/layouts/MainLayout';
 import { ROUTE_PATHS } from './routePaths';
 import { HomePage } from '@/pages/home/HomePage';
@@ -18,6 +19,30 @@ import { BlogDetailPage } from '@/pages/blog/BlogDetailPage';
 import { ContactPage } from '@/pages/contact/ContactPage';
 import { LocationServicePage } from '@/pages/locations/LocationServicePage';
 import { maharashtraLocationPages } from '@/data/locations/maharashtraLocationsData';
+
+const AdminAuthGuard = lazy(() =>
+  import('@/admin/components/AdminAuthGuard').then((m) => ({ default: m.AdminAuthGuard })),
+);
+const AdminLogin = lazy(() =>
+  import('@/admin/pages/AdminLogin').then((m) => ({ default: m.AdminLogin })),
+);
+const AdminDashboard = lazy(() =>
+  import('@/admin/pages/AdminDashboard').then((m) => ({ default: m.AdminDashboard })),
+);
+const BlogsAdmin = lazy(() =>
+  import('@/admin/pages/BlogsAdmin').then((m) => ({ default: m.BlogsAdmin })),
+);
+const ContactAdmin = lazy(() =>
+  import('@/admin/pages/ContactAdmin').then((m) => ({ default: m.ContactAdmin })),
+);
+
+function AdminLoadingFallback() {
+  return (
+    <div className="flex min-h-screen items-center justify-center bg-[#FAF9F5] text-sm font-semibold text-[#0A5424]">
+      Loading Admin Panel...
+    </div>
+  );
+}
 import { NotFoundPage } from '@/pages/not-found/NotFoundPage';
 
 export function AppRoutes() {
@@ -47,6 +72,32 @@ export function AppRoutes() {
           />
         ))}
         <Route path={ROUTE_PATHS.NOT_FOUND} element={<NotFoundPage />} />
+      </Route>
+
+      {/* Admin CMS Routes (outside MainLayout, no public Navbar or FloatingContactButtons) */}
+      <Route
+        path={ROUTE_PATHS.ADMIN_LOGIN}
+        element={
+          <Suspense fallback={<AdminLoadingFallback />}>
+            <AdminLogin />
+          </Suspense>
+        }
+      />
+      <Route
+        path={ROUTE_PATHS.ADMIN}
+        element={
+          <Suspense fallback={<AdminLoadingFallback />}>
+            <AdminAuthGuard>
+              <Outlet />
+            </AdminAuthGuard>
+          </Suspense>
+        }
+      >
+        <Route index element={<Navigate to={ROUTE_PATHS.ADMIN_DASHBOARD} replace />} />
+        <Route path="dashboard" element={<AdminDashboard />} />
+        <Route path="blogs" element={<BlogsAdmin />} />
+        <Route path="contact" element={<ContactAdmin />} />
+        <Route path="*" element={<Navigate to={ROUTE_PATHS.ADMIN_DASHBOARD} replace />} />
       </Route>
     </Routes>
   );

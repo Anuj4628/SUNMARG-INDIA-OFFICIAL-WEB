@@ -17,5 +17,10 @@ export const ROUTE_PATHS = {
   BLOG: '/blog',
   BLOG_DETAIL: '/blog/:slug',
   CONTACT: '/contact',
+  ADMIN: '/admin',
+  ADMIN_LOGIN: '/admin/login',
+  ADMIN_DASHBOARD: '/admin/dashboard',
+  ADMIN_BLOGS: '/admin/blogs',
+  ADMIN_CONTACT: '/admin/contact',
   NOT_FOUND: '*',
 };

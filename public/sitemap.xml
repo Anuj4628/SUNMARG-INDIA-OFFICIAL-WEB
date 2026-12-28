@@ -1,6 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <!-- Main Pages -->
   <url>
     <loc>https://sunmargindia.com/</loc>
     <changefreq>weekly</changefreq>
@@ -36,8 +35,6 @@
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
-
-  <!-- Service Detail Pages -->
   <url>
     <loc>https://sunmargindia.com/services/domain-registration</loc>
     <changefreq>monthly</changefreq>
@@ -83,8 +80,6 @@
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
-
-  <!-- Certification Pages -->
   <url>
     <loc>https://sunmargindia.com/certification/iso-certification</loc>
     <changefreq>monthly</changefreq>
@@ -110,8 +105,6 @@
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
-
-  <!-- Maharashtra Location Landing Pages (12) -->
   <url>
     <loc>https://sunmargindia.com/website-development-south-mumbai</loc>
     <changefreq>monthly</changefreq>
@@ -172,8 +165,61 @@
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
-
-  <!-- Blog Articles (25) -->
+  <url>
+    <loc>https://sunmargindia.com/portfolio/skytech</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://sunmargindia.com/portfolio/quotation-software</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://sunmargindia.com/portfolio/industrial-valve</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://sunmargindia.com/portfolio/sr-finco</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://sunmargindia.com/portfolio/prayag-steel</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://sunmargindia.com/portfolio/apollo-forge</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://sunmargindia.com/portfolio/vedantara-metal</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://sunmargindia.com/portfolio/goga-stainless</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://sunmargindia.com/portfolio/rudhira-metal</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://sunmargindia.com/portfolio/suraj-pipe-fitting</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://sunmargindia.com/portfolio/raymond-ispat</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
   <url>
     <loc>https://sunmargindia.com/blog/website-development-cost-india</loc>
     <lastmod>2026-12-20</lastmod>
@@ -184,19 +230,13 @@
     <loc>https://sunmargindia.com/blog/how-to-create-business-website</loc>
     <lastmod>2026-12-18</lastmod>
     <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://sunmargindia.com/blog/choose-website-development-company-mumbai</loc>
-    <lastmod>2026-12-26</lastmod>
-    <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://sunmargindia.com/blog/website-not-getting-customers</loc>
     <lastmod>2026-12-16</lastmod>
     <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://sunmargindia.com/blog/seo-services-cost-india</loc>
@@ -214,7 +254,7 @@
     <loc>https://sunmargindia.com/blog/website-not-showing-on-google</loc>
     <lastmod>2026-12-17</lastmod>
     <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://sunmargindia.com/blog/local-seo-india</loc>
@@ -226,17 +266,11 @@
     <loc>https://sunmargindia.com/blog/how-to-choose-domain-name</loc>
     <lastmod>2026-12-16</lastmod>
     <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://sunmargindia.com/blog/what-is-web-hosting</loc>
     <lastmod>2026-12-17</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://sunmargindia.com/blog/website-development-seo-navi-mumbai</loc>
-    <lastmod>2026-12-26</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -244,23 +278,17 @@
     <loc>https://sunmargindia.com/blog/domain-vs-web-hosting</loc>
     <lastmod>2026-12-16</lastmod>
     <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://sunmargindia.com/blog/professional-business-email-setup</loc>
     <lastmod>2026-12-18</lastmod>
     <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://sunmargindia.com/blog/google-workspace-india</loc>
     <lastmod>2026-12-20</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://sunmargindia.com/blog/seo-services-pune-google-visibility</loc>
-    <lastmod>2026-12-26</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -274,17 +302,11 @@
     <loc>https://sunmargindia.com/blog/what-is-iso-certification</loc>
     <lastmod>2026-12-19</lastmod>
     <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://sunmargindia.com/blog/social-media-marketing-cost-india</loc>
     <lastmod>2026-12-20</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://sunmargindia.com/blog/digital-marketing-small-businesses-thane</loc>
-    <lastmod>2026-12-26</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -298,25 +320,49 @@
     <loc>https://sunmargindia.com/blog/seo-vs-google-ads</loc>
     <lastmod>2026-12-21</lastmod>
     <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://sunmargindia.com/blog/google-business-profile-setup</loc>
     <lastmod>2026-12-22</lastmod>
     <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://sunmargindia.com/blog/generate-business-leads-online</loc>
     <lastmod>2026-12-22</lastmod>
     <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://sunmargindia.com/blog/website-security-checklist</loc>
     <lastmod>2026-12-23</lastmod>
     <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://sunmargindia.com/blog/choose-website-development-company-mumbai</loc>
+    <lastmod>2026-12-26</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://sunmargindia.com/blog/seo-services-pune-google-visibility</loc>
+    <lastmod>2026-12-26</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://sunmargindia.com/blog/digital-marketing-small-businesses-thane</loc>
+    <lastmod>2026-12-26</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://sunmargindia.com/blog/website-development-seo-navi-mumbai</loc>
+    <lastmod>2026-12-26</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://sunmargindia.com/blog/online-presence-south-mumbai-vasai-virar</loc>

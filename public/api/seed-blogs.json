@@ -1,0 +1,2460 @@
+{
+  "categories": [
+    "Website Development",
+    "SEO & Organic Growth",
+    "Domains & Web Hosting",
+    "Business Email & Google Workspace",
+    "ISO Certification",
+    "Social Media Marketing",
+    "Google Ads & Paid Marketing",
+    "Website Security & Business Growth"
+  ],
+  "articles": [
+    {
+      "slug": "website-development-cost-india",
+      "title": "Website Development Cost in India: Complete Pricing Guide for 2027",
+      "excerpt": "A transparent breakdown of what a business website costs in India, what drives pricing up or down, and how to budget for domain, hosting, SEO, and ongoing maintenance.",
+      "category": "Website Development",
+      "featured_image": "/src/assets/images/services/website-development/website-development-hero.webp",
+      "featured_image_alt": "Modern web development workstation showing a responsive corporate website layout",
+      "author": "Sunmarg India Editorial Team",
+      "seo_title": "Website Development Cost in India (2027 Pricing Guide) | SUNMARG INDIA",
+      "seo_description": "Understand realistic website development costs in India for business websites, corporate portals, and e-commerce stores, including domain, hosting, and maintenance factors.",
+      "focus_keyword": "website development cost in India",
+      "tags": [
+        "Website Pricing",
+        "Business Website",
+        "Web Development",
+        "India"
+      ],
+      "reading_time": 4,
+      "published_at": "2026-11-18 00:00:00",
+      "content": {
+        "intro": "One of the first questions Indian business owners ask before launching online is simple: how much does a professional website actually cost? Quotations in India can range from a few thousand rupees for a basic template to several lakhs for a custom web application. Understanding what sits behind those numbers helps you invest wisely without overpaying or ending up with an unusable site.",
+        "sections": [
+          {
+            "heading": "Typical Website Development Cost Ranges in India",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "text": "Website pricing depends primarily on scope, design originality, technical complexity, and content readiness. The table below outlines typical market ranges in India so you can benchmark proposals realistically."
+              },
+              {
+                "type": "table",
+                "headers": [
+                  "Website Type",
+                  "Typical Scope",
+                  "Estimated Market Range (INR)"
+                ],
+                "rows": [
+                  [
+                    "Starter / One-Page Profile",
+                    "Company intro, services summary, contact form, mobile layout",
+                    "₹12,000 – ₹25,000"
+                  ],
+                  [
+                    "Multi-Page Business Website",
+                    "5–12 custom pages, enquiry forms, basic on-page SEO, WhatsApp/call CTAs",
+                    "₹25,000 – ₹60,000"
+                  ],
+                  [
+                    "Industrial / Corporate Catalogue",
+                    "Product categories, spec sheets, downloadable brochures, inquiry workflow",
+                    "₹50,000 – ₹1,25,000"
+                  ],
+                  [
+                    "E-Commerce Storefront",
+                    "Product catalogue, cart, payment gateway integration, order notifications",
+                    "₹60,000 – ₹2,50,000+"
+                  ],
+                  [
+                    "Custom Web Application",
+                    "Custom dashboards, portals, third-party APIs, role-based access",
+                    "₹2,00,000+ (scope-based)"
+                  ]
+                ]
+              },
+              {
+                "type": "callout",
+                "variant": "note",
+                "title": "Pricing Depends on Scope, Not Just Page Count",
+                "text": "Two 8-page websites can have very different costs if one uses a generic pre-built theme while the other involves custom UI/UX design, product photography preparation, structured SEO architecture, and performance optimisation."
+              }
+            ]
+          },
+          {
+            "heading": "Key Factors That Influence Website Pricing",
+            "blocks": [
+              {
+                "type": "subheading",
+                "text": "1. Custom Design vs. Pre-Built Templates"
+              },
+              {
+                "type": "paragraph",
+                "text": "Pre-built templates reduce design time and suit tight budgets, but they often look similar to competitors and carry unused code that slows loading speed. Custom design aligns typography, layout, and conversion flows with your specific brand and customer journey."
+              },
+              {
+                "type": "subheading",
+                "text": "2. Content Creation and Product Structuring"
+              },
+              {
+                "type": "paragraph",
+                "text": "If you already have clear copy, product specifications, and high-resolution photographs, development moves faster. When an agency needs to structure technical product catalogues, write SEO-friendly service descriptions, or source/prepare visuals, that effort is factored into the quote."
+              },
+              {
+                "type": "subheading",
+                "text": "3. Technical SEO and Speed Engineering"
+              },
+              {
+                "type": "paragraph",
+                "text": "Clean semantic HTML, proper heading hierarchy, schema markup, XML sitemaps, compressed WebP images, and Core Web Vitals tuning are essential for search visibility. Treat technical SEO as part of the build rather than an afterthought."
+              },
+              {
+                "type": "subheading",
+                "text": "4. Integrations and Compliance Requirements"
+              },
+              {
+                "type": "paragraph",
+                "text": "Payment gateways, CRM webhooks, Google Workspace email routing, GST invoice workflows, and multi-language support add engineering and testing hours."
+              }
+            ]
+          },
+          {
+            "heading": "Recurring Costs to Budget After Launch",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "text": "Building the website is a one-time project cost, while keeping it live, secure, and updated involves modest annual expenses:"
+              },
+              {
+                "type": "checklist",
+                "items": [
+                  "Domain name renewal (.com, .in, or .co.in) — billed annually",
+                  "Web hosting renewal (shared, cloud, or VPS depending on traffic)",
+                  "SSL certificate (often included via Let’s Encrypt on quality hosting)",
+                  "Professional business email or Google Workspace per-user subscription",
+                  "Periodic security updates, backups, and content changes"
+                ]
+              }
+            ]
+          },
+          {
+            "heading": "How to Evaluate a Website Proposal Before Signing",
+            "blocks": [
+              {
+                "type": "orderedList",
+                "items": [
+                  "Confirm who owns the domain name and hosting account after launch — always register them in your company’s name.",
+                  "Check whether mobile responsiveness, on-page SEO basics, and contact form testing are explicitly included.",
+                  "Ask for a clear timeline with milestones: design approval, staging review, and final launch.",
+                  "Clarify post-launch support terms so small text or image updates do not become unexpected expenses."
+                ]
+              }
+            ]
+          }
+        ],
+        "conclusion": "A well-built business website is a long-term sales asset, not just a digital brochure. Instead of chasing the lowest possible quote, focus on transparent deliverables, clean mobile performance, ownership of your domain and code, and a structure designed to turn visitors into genuine enquiries.",
+        "faqs": [
+          {
+            "question": "Can I start with a smaller website and expand it later?",
+            "answer": "Yes. Many Indian businesses start with a focused 5–8 page corporate site and add product catalogues, blog sections, or landing pages as their offerings grow."
+          },
+          {
+            "question": "Are domain and hosting included in website development cost?",
+            "answer": "Some agencies bundle the first year of domain and hosting, while others bill them separately so your company retains direct ownership. Always ask for an itemised breakdown."
+          },
+          {
+            "question": "How long does it take to build a business website?",
+            "answer": "A standard corporate website typically takes 2 to 4 weeks once content and approvals are in place. Larger product catalogues or e-commerce builds can take 4 to 8 weeks."
+          }
+        ],
+        "internalLinks": [
+          {
+            "label": "Website Development Services",
+            "path": "/services/website-development"
+          },
+          {
+            "label": "Domain Registration",
+            "path": "/services/domain-registration"
+          },
+          {
+            "label": "Web Hosting",
+            "path": "/services/web-hosting"
+          }
+        ],
+        "references": [
+          {
+            "label": "Google Search Central — SEO Starter Guide",
+            "url": "https://developers.google.com/search/docs/fundamentals/seo-starter-guide"
+          },
+          {
+            "label": "web.dev — Core Web Vitals Overview",
+            "url": "https://web.dev/articles/vitals"
+          }
+        ],
+        "relatedSlugs": [
+          "how-to-create-business-website",
+          "website-not-getting-customers",
+          "domain-vs-web-hosting"
+        ]
+      }
+    },
+    {
+      "slug": "how-to-create-business-website",
+      "title": "How to Create a Professional Business Website in India",
+      "excerpt": "A practical step-by-step blueprint for Indian businesses to plan, structure, build, and launch a credible website without common technical or design mistakes.",
+      "category": "Website Development",
+      "featured_image": "/src/assets/images/hero/slide-1.webp",
+      "featured_image_alt": "Corporate workspace showing website planning and digital strategy tools",
+      "author": "Sunmarg India Editorial Team",
+      "seo_title": "How to Create a Professional Business Website in India | SUNMARG INDIA",
+      "seo_description": "Step-by-step guide to planning, designing, and launching a credible business website in India—from domain selection and content structure to SEO and launch checks.",
+      "focus_keyword": "how to create a business website in India",
+      "tags": [
+        "Website Guide",
+        "Small Business",
+        "Web Design",
+        "Launch Checklist"
+      ],
+      "reading_time": 3,
+      "published_at": "2026-11-21 00:00:00",
+      "content": {
+        "intro": "Launching a business website becomes straightforward when you follow a clear sequence instead of jumping straight into colours and templates. Whether you run a manufacturing unit in Mumbai, a consultancy, or a growing startup, every successful website starts with clarity on who it serves and what action visitors should take.",
+        "sections": [
+          {
+            "heading": "Step 1: Define Your Website Goal and Core Pages",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "text": "Before writing a single line of code, list the primary job your website must perform. For most B2B and service companies in India, that job is generating phone calls, WhatsApp messages, and quote requests."
+              },
+              {
+                "type": "list",
+                "items": [
+                  "Home: Clear value proposition, core services, client trust indicators, and primary CTA",
+                  "About Us: Company background, capabilities, location, and why buyers trust you",
+                  "Services or Products: Dedicated pages for each major offering so searchers find exact answers",
+                  "Portfolio / Work: Real examples of completed work or product ranges",
+                  "Contact Us: Office address, clickable phone/email, map embed, and simple enquiry form"
+                ]
+              }
+            ]
+          },
+          {
+            "heading": "Step 2: Register Your Domain and Choose Reliable Hosting",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "text": "Pick a short, memorable domain name that matches your company name—ideally a .com or .in extension. Pair it with reliable hosting that supports HTTPS (SSL), automated backups, and fast server response times for visitors across India."
+              }
+            ]
+          },
+          {
+            "heading": "Step 3: Write Clear, Customer-Focused Copy",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "text": "Avoid vague slogans. State what you manufacture or provide, which industries or cities you serve, and how customers can request a quote. Use real specifications, certifications you genuinely hold, and clear photographs of your products or workspace."
+              }
+            ]
+          },
+          {
+            "heading": "Step 4: Design for Mobile First and Fast Loading",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "text": "A large share of Indian buyers browse on smartphones over mobile data. Ensure buttons are easy to tap, phone numbers are click-to-call, text is readable without pinching, and images are compressed in WebP format."
+              }
+            ]
+          },
+          {
+            "heading": "Step 5: Complete Pre-Launch SEO and Functional Checks",
+            "blocks": [
+              {
+                "type": "checklist",
+                "items": [
+                  "Verify unique page titles and meta descriptions on every page",
+                  "Test every enquiry form, email notification, and WhatsApp link",
+                  "Confirm SSL padlock loads cleanly with no mixed-content warnings",
+                  "Submit your XML sitemap in Google Search Console after launch"
+                ]
+              }
+            ]
+          }
+        ],
+        "conclusion": "Creating a professional business website is less about flashy effects and more about clarity, speed, mobile usability, and trust. Follow a structured plan and your website will serve as a dependable foundation for SEO, Google Ads, and referrals.",
+        "faqs": [
+          {
+            "question": "Should I build my website on a DIY builder or hire an agency?",
+            "answer": "DIY builders can work for very small personal projects, while an experienced web development team is better when you need custom branding, technical SEO, product catalogues, and reliable support."
+          },
+          {
+            "question": "What details should I prepare before hiring a web developer?",
+            "answer": "Prepare your company logo, business address and contact numbers, list of services or products, any existing brochures, and 2–3 reference websites whose layout style you like."
+          },
+          {
+            "question": "Do I need a blog on my business website right away?",
+            "answer": "You can launch your core pages first and add a blog once your primary service pages are live, or launch both together if content marketing is part of your growth plan."
+          }
+        ],
+        "internalLinks": [
+          {
+            "label": "Website Development Services",
+            "path": "/services/website-development"
+          },
+          {
+            "label": "SEO Services",
+            "path": "/services/seo-services"
+          }
+        ],
+        "references": [
+          {
+            "label": "Google Search Console Help",
+            "url": "https://support.google.com/webmasters/"
+          }
+        ],
+        "relatedSlugs": [
+          "website-development-cost-india",
+          "how-to-choose-domain-name",
+          "website-security-checklist"
+        ]
+      }
+    },
+    {
+      "slug": "website-not-getting-customers",
+      "title": "Why Is Your Website Not Getting Customers? Common Problems and Solutions",
+      "excerpt": "Have a live website that rarely brings enquiries? Here are the most common design, messaging, speed, and visibility gaps holding back conversions—and how to fix them.",
+      "category": "Website Development",
+      "featured_image": "/src/assets/images/industries/corporate.webp",
+      "featured_image_alt": "Business team analysing website conversion issues and user experience",
+      "author": "Sunmarg India Editorial Team",
+      "seo_title": "Why Your Website Is Not Getting Customers (And How to Fix It) | SUNMARG INDIA",
+      "seo_description": "Discover why a business website fails to generate enquiries—from slow loading and weak messaging to missing SEO and poor mobile UX—and practical ways to fix each issue.",
+      "focus_keyword": "why is my website not getting customers",
+      "tags": [
+        "Conversion",
+        "Lead Generation",
+        "UX Design",
+        "Website Audit"
+      ],
+      "reading_time": 3,
+      "published_at": "2026-11-27 00:00:00",
+      "content": {
+        "intro": "Many business owners launch a website expecting phone calls and quote requests to start arriving automatically, only to hear silence for months. When a website fails to generate customers, the root cause usually falls into one of two buckets: not enough relevant visitors are finding the site, or visitors arrive and leave without trusting or contacting you.",
+        "sections": [
+          {
+            "heading": "1. Visitors Cannot Immediately Tell What You Offer",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "text": "If your homepage hero uses generic phrases like \"Welcome to Excellence\" instead of clearly stating your product or service and who it is for, busy visitors leave within seconds. State your core offering, location or service area, and next step right at the top."
+              }
+            ]
+          },
+          {
+            "heading": "2. Slow Loading Speed and Broken Mobile Layouts",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "text": "Uncompressed multi-megabyte images, heavy scripts, and cramped mobile menus frustrate smartphone users. Test your site on a mid-range Android phone over 4G—if it feels sluggish or requires horizontal scrolling, fix performance and responsive spacing first."
+              }
+            ]
+          },
+          {
+            "heading": "3. Weak Calls-to-Action and Friction in Contact Forms",
+            "blocks": [
+              {
+                "type": "list",
+                "items": [
+                  "Make phone numbers and WhatsApp links clickable from every key page.",
+                  "Keep enquiry forms short—Name, Phone/Email, Requirement—instead of demanding 12 mandatory fields.",
+                  "Place clear CTAs after service explanations rather than hiding contact details only in the footer."
+                ]
+              }
+            ]
+          },
+          {
+            "heading": "4. No Search Visibility or Targeted Traffic",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "text": "Even a well-designed website cannot convert visitors if nobody sees it. Without proper on-page SEO, Google Business Profile linkage, or targeted Google Ads, your site remains invisible to buyers actively searching for your services."
+              }
+            ]
+          }
+        ],
+        "conclusion": "Fixing a non-performing website rarely requires starting from zero. Clarify your headline and service pages, speed up mobile loading, simplify your enquiry path, and pair the site with focused SEO or search advertising.",
+        "faqs": [
+          {
+            "question": "How can I tell if my problem is low traffic or low conversion?",
+            "answer": "Check Google Analytics 4 and Google Search Console. Very few visitors means you have a visibility/SEO problem; steady visitors with almost no enquiries points to messaging, trust, or UX issues."
+          },
+          {
+            "question": "Should I redesign my whole website if it is not converting?",
+            "answer": "Not always. Often, rewriting key headlines, adding clear service pages, improving mobile speed, and simplifying contact forms delivers meaningful improvement without a full rebuild."
+          }
+        ],
+        "internalLinks": [
+          {
+            "label": "Website Development Services",
+            "path": "/services/website-development"
+          },
+          {
+            "label": "SEO Services",
+            "path": "/services/seo-services"
+          }
+        ],
+        "references": [
+          {
+            "label": "web.dev — Speed and Conversion",
+            "url": "https://web.dev/explore/fast"
+          }
+        ],
+        "relatedSlugs": [
+          "generate-business-leads-online",
+          "website-not-showing-on-google",
+          "website-development-cost-india"
+        ]
+      }
+    },
+    {
+      "slug": "seo-services-cost-india",
+      "title": "SEO Services Cost in India: Pricing, Deliverables and Benefits",
+      "excerpt": "A practical guide to monthly SEO pricing in India, what legitimate agencies actually deliver each month, and how to avoid low-cost spam packages that harm your domain.",
+      "category": "SEO & Organic Growth",
+      "featured_image": "/src/assets/images/services/seo-services/seo-services-hero.webp",
+      "featured_image_alt": "SEO analytics dashboard displaying organic search performance metrics",
+      "author": "Sunmarg India Editorial Team",
+      "seo_title": "SEO Services Cost in India: Pricing & Deliverables Guide | SUNMARG INDIA",
+      "seo_description": "Learn what SEO services cost in India, what monthly retainers actually include, how to spot unrealistic promises, and how to evaluate ROI for your business.",
+      "focus_keyword": "SEO services cost in India",
+      "tags": [
+        "SEO Pricing",
+        "Digital Marketing",
+        "Organic Growth",
+        "India"
+      ],
+      "reading_time": 3,
+      "published_at": "2026-11-29 00:00:00",
+      "content": {
+        "intro": "Search Engine Optimisation pricing in India varies widely—from suspiciously cheap ₹3,000/month packages to comprehensive retainers for competitive national or B2B industries. Because SEO takes consistent engineering, content, and authority work over months, understanding what you are paying for is essential before hiring an agency.",
+        "sections": [
+          {
+            "heading": "Typical Monthly SEO Pricing Ranges in India",
+            "blocks": [
+              {
+                "type": "table",
+                "headers": [
+                  "SEO Tier",
+                  "Suitable For",
+                  "Typical Monthly Range (INR)"
+                ],
+                "rows": [
+                  [
+                    "Local / Single-City SEO",
+                    "Clinics, local service providers, Mumbai/city-focused businesses",
+                    "₹10,000 – ₹22,000 / month"
+                  ],
+                  [
+                    "Growth / B2B & Multi-Service SEO",
+                    "Manufacturers, consultants, SaaS, regional brands",
+                    "₹20,000 – ₹45,000 / month"
+                  ],
+                  [
+                    "Competitive / E-Commerce SEO",
+                    "Large catalogues, pan-India competitive keywords",
+                    "₹45,000 – ₹1,00,000+ / month"
+                  ]
+                ]
+              }
+            ]
+          },
+          {
+            "heading": "What Legitimate SEO Deliverables Should Include",
+            "blocks": [
+              {
+                "type": "checklist",
+                "items": [
+                  "Technical audit: crawlability, indexing, canonical tags, Core Web Vitals, broken link fixes",
+                  "Keyword and search-intent mapping across your core service and product pages",
+                  "On-page optimisation: titles, meta descriptions, headings, internal linking, schema markup",
+                  "Helpful content creation: service page improvements and original informational articles",
+                  "Local SEO & Google Business Profile alignment (where location-relevant)",
+                  "Transparent monthly reporting via Google Search Console and GA4"
+                ]
+              }
+            ]
+          },
+          {
+            "heading": "Red Flags to Avoid When Comparing SEO Quotes",
+            "blocks": [
+              {
+                "type": "callout",
+                "variant": "warning",
+                "title": "Beware of Guaranteed #1 Ranking Promises",
+                "text": "No agency controls Google’s ranking algorithms. Promises of \"guaranteed first-page rankings in 15 days\" or \"500 backlinks for ₹4,000\" usually rely on automated spam links that can damage your site’s long-term credibility."
+              }
+            ]
+          }
+        ],
+        "conclusion": "Good SEO is a steady compounding investment in your website’s structure, content quality, and relevance. Choose an agency that explains its deliverables clearly, reports using real Search Console data, and aligns SEO with your business enquiries.",
+        "faqs": [
+          {
+            "question": "How long does SEO take to show meaningful results?",
+            "answer": "Technical fixes and local profile improvements can show movement within a few weeks, while competitive organic keyword growth typically takes 3 to 6 months or more depending on competition and site history."
+          },
+          {
+            "question": "Is SEO a one-time task or an ongoing service?",
+            "answer": "Foundational technical SEO can be set up once, but search competition, content expansion, and algorithm updates make ongoing optimisation valuable for sustained growth."
+          }
+        ],
+        "internalLinks": [
+          {
+            "label": "SEO Services",
+            "path": "/services/seo-services"
+          },
+          {
+            "label": "Website Development Services",
+            "path": "/services/website-development"
+          }
+        ],
+        "references": [
+          {
+            "label": "Google Search Central — Do You Need an SEO?",
+            "url": "https://developers.google.com/search/docs/fundamentals/do-i-need-seo"
+          }
+        ],
+        "relatedSlugs": [
+          "how-to-rank-website-on-google",
+          "seo-vs-google-ads",
+          "local-seo-india"
+        ]
+      }
+    },
+    {
+      "slug": "how-to-rank-website-on-google",
+      "title": "How to Rank Your Business Website on Google",
+      "excerpt": "A clear, no-hype roadmap covering the technical, content, and authority fundamentals that help Indian business websites earn stronger visibility on Google Search.",
+      "category": "SEO & Organic Growth",
+      "featured_image": "/src/assets/images/hero/slide-3.webp",
+      "featured_image_alt": "Digital growth and search visibility strategy presentation",
+      "author": "Sunmarg India Editorial Team",
+      "seo_title": "How to Rank Your Business Website on Google | SUNMARG INDIA",
+      "seo_description": "Learn the practical fundamentals of ranking a business website on Google: search intent, technical health, on-page structure, helpful content, and local authority.",
+      "focus_keyword": "how to rank website on Google",
+      "tags": [
+        "Google Ranking",
+        "SEO Basics",
+        "On-Page SEO",
+        "Search Visibility"
+      ],
+      "reading_time": 3,
+      "published_at": "2026-12-01 00:00:00",
+      "content": {
+        "intro": "Ranking on Google is not about secret tricks—it is about making your website easy for search engines to crawl and genuinely useful for the person searching. When your pages answer customer questions better and faster than competing sites, search visibility follows naturally over time.",
+        "sections": [
+          {
+            "heading": "1. Start With Real Customer Search Intent",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "text": "Map each core service or product to a dedicated page. For example, a manufacturer should not lump five distinct product lines onto one generic page—separate pages let Google match each query to the most relevant result."
+              }
+            ]
+          },
+          {
+            "heading": "2. Nail Technical Crawlability and Page Experience",
+            "blocks": [
+              {
+                "type": "list",
+                "items": [
+                  "Ensure important pages are not blocked by robots.txt or accidental noindex tags.",
+                  "Submit an accurate XML sitemap in Google Search Console.",
+                  "Use clean, descriptive URLs and consistent canonical tags.",
+                  "Optimise mobile speed and Core Web Vitals (LCP, CLS, INP)."
+                ]
+              }
+            ]
+          },
+          {
+            "heading": "3. Structure Every Page With Clear On-Page SEO",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "text": "Write a unique, compelling title tag and meta description for every page. Use one clear H1 heading, logical H2/H3 subheadings, descriptive alt text for images, and natural internal links connecting related services and guides."
+              }
+            ]
+          },
+          {
+            "heading": "4. Build Genuine Authority and Local Signals",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "text": "Keep your business Name, Address, and Phone (NAP) consistent across your website, Google Business Profile, and reputable industry directories. Publish original, helpful articles that demonstrate real domain expertise."
+              }
+            ]
+          }
+        ],
+        "conclusion": "Consistent technical hygiene, dedicated service pages, helpful content, and authentic local signals form the most reliable path to stronger Google rankings.",
+        "faqs": [
+          {
+            "question": "Do meta keywords still help Google rankings?",
+            "answer": "No. Google has not used the meta keywords tag for ranking for many years. Focus instead on clear page titles, helpful headings, and comprehensive on-page content."
+          },
+          {
+            "question": "How often should I update my website for SEO?",
+            "answer": "Keep core service information accurate whenever offerings change, and publish genuinely helpful guides or case updates regularly rather than posting thin filler text."
+          }
+        ],
+        "internalLinks": [
+          {
+            "label": "SEO Services",
+            "path": "/services/seo-services"
+          },
+          {
+            "label": "Google Business Profile Setup",
+            "path": "/blog/google-business-profile-setup"
+          }
+        ],
+        "references": [
+          {
+            "label": "Google Search Essentials",
+            "url": "https://developers.google.com/search/docs/essentials"
+          }
+        ],
+        "relatedSlugs": [
+          "website-not-showing-on-google",
+          "local-seo-india",
+          "seo-services-cost-india"
+        ]
+      }
+    },
+    {
+      "slug": "website-not-showing-on-google",
+      "title": "Why Is My Website Not Showing on Google? Causes and Fixes",
+      "excerpt": "If searching your brand name or domain on Google shows nothing, use this practical diagnostic checklist to find and fix indexing, robots.txt, and rendering blocks.",
+      "category": "SEO & Organic Growth",
+      "featured_image": "/src/assets/images/industries/engineering.webp",
+      "featured_image_alt": "Technical engineer diagnosing website indexing and search crawlability",
+      "author": "Sunmarg India Editorial Team",
+      "seo_title": "Why Is My Website Not Showing on Google? Causes & Fixes | SUNMARG INDIA",
+      "seo_description": "Diagnose why your website is missing from Google Search—indexing delays, noindex tags, robots.txt blocks, canonical errors, and JavaScript rendering issues explained.",
+      "focus_keyword": "why is my website not showing on Google",
+      "tags": [
+        "Indexing",
+        "Search Console",
+        "Technical SEO",
+        "Troubleshooting"
+      ],
+      "reading_time": 3,
+      "published_at": "2026-12-03 00:00:00",
+      "content": {
+        "intro": "Seeing zero results when you search for your own new website can be alarming. First, check whether Google has indexed your pages at all by typing site:yourdomain.com into Google Search. If nothing appears—or only one page shows up—one of these technical causes is usually responsible.",
+        "sections": [
+          {
+            "heading": "1. The Site Is Too New or Has Not Been Submitted",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "text": "Google discovers new domains through links and sitemaps. If your site launched recently with no inbound links and no sitemap submitted in Google Search Console, crawling can take days or weeks."
+              }
+            ]
+          },
+          {
+            "heading": "2. Accidental noindex Tag or robots.txt Block",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "text": "Developers often block search engines on staging sites and occasionally forget to remove the block at launch. Inspect your page source for <meta name=\"robots\" content=\"noindex\"> and check your /robots.txt file for Disallow: /."
+              }
+            ]
+          },
+          {
+            "heading": "3. Client-Side JavaScript Rendering Issues",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "text": "Single-page applications that rely purely on client-side rendering without proper metadata, crawlable links, or prerendering can make it harder for crawlers to discover deep routes."
+              }
+            ]
+          },
+          {
+            "heading": "4. Step-by-Step Fix Checklist",
+            "blocks": [
+              {
+                "type": "orderedList",
+                "items": [
+                  "Verify your domain in Google Search Console.",
+                  "Use the URL Inspection tool on your homepage and key service URLs.",
+                  "Confirm robots.txt allows crawling and there is no noindex directive.",
+                  "Submit your XML sitemap (/sitemap.xml) and request indexing for priority pages."
+                ]
+              }
+            ]
+          }
+        ],
+        "conclusion": "Most \"missing from Google\" issues come down to unsubmitted sitemaps, staging blocks left in place, or poor internal linking. A quick Search Console inspection pinpoints the exact cause within minutes.",
+        "faqs": [
+          {
+            "question": "How long does Google take to index a new website?",
+            "answer": "After verifying Search Console and submitting a clean sitemap, initial indexing often begins within a few days to two weeks, though full crawling depends on site quality and crawl budget."
+          },
+          {
+            "question": "My website is indexed, so why is it not on page 1?",
+            "answer": "Indexing means Google knows your page exists; ranking requires relevance, strong content, technical health, and authority compared to competing pages."
+          }
+        ],
+        "internalLinks": [
+          {
+            "label": "SEO Services",
+            "path": "/services/seo-services"
+          },
+          {
+            "label": "How to Rank Your Website on Google",
+            "path": "/blog/how-to-rank-website-on-google"
+          }
+        ],
+        "references": [
+          {
+            "label": "Google Search Console URL Inspection Tool",
+            "url": "https://support.google.com/webmasters/answer/9012289"
+          }
+        ],
+        "relatedSlugs": [
+          "how-to-rank-website-on-google",
+          "seo-services-pune-google-visibility",
+          "seo-services-cost-india"
+        ]
+      }
+    },
+    {
+      "slug": "local-seo-india",
+      "title": "Local SEO in India: How to Get More Customers from Google Search",
+      "excerpt": "How Indian businesses in cities like Mumbai, Pune, Delhi, and Bengaluru can capture high-intent local searches and Google Maps enquiries.",
+      "category": "SEO & Organic Growth",
+      "featured_image": "/src/assets/images/industries/manufacturing.webp",
+      "featured_image_alt": "Indian manufacturing facility serving regional and local B2B buyers",
+      "author": "Sunmarg India Editorial Team",
+      "seo_title": "Local SEO in India: Get More Local Customers from Google | SUNMARG INDIA",
+      "seo_description": "Master local SEO in India—optimise your Google Business Profile, NAP consistency, local service pages, and customer reviews to attract nearby buyers.",
+      "focus_keyword": "local SEO India",
+      "tags": [
+        "Local SEO",
+        "Google Maps",
+        "Mumbai Business",
+        "Lead Generation"
+      ],
+      "reading_time": 3,
+      "published_at": "2026-12-05 00:00:00",
+      "content": {
+        "intro": "When someone searches for a service provider, clinic, or supplier near their city or industrial hub, Google displays a local Map Pack alongside organic website results. Local SEO helps your business appear accurately in both places when nearby buyers are ready to call or visit.",
+        "sections": [
+          {
+            "heading": "1. Complete and Verify Your Google Business Profile",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "text": "Your Google Business Profile (GBP) is the cornerstone of local visibility. Choose the most accurate primary category, add your real office address, working phone number, business hours, and genuine photos of your office or products."
+              }
+            ]
+          },
+          {
+            "heading": "2. Maintain Strict NAP Consistency",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "text": "Your Business Name, Address, and Phone number (NAP) should match cleanly across your website footer, contact page, Google Business Profile, and Indian business directories. Avoid conflicting old numbers or abbreviated addresses."
+              }
+            ]
+          },
+          {
+            "heading": "3. Build Location-Relevant Content Without Keyword Stuffing",
+            "blocks": [
+              {
+                "type": "list",
+                "items": [
+                  "Mention the cities and regions you genuinely serve naturally on your service and contact pages.",
+                  "Embed LocalBusiness JSON-LD structured data only with verified address and contact details.",
+                  "Encourage satisfied clients to leave honest, specific Google reviews and reply to them professionally."
+                ]
+              }
+            ]
+          }
+        ],
+        "conclusion": "Local SEO rewards accuracy, consistency, and genuine customer trust. Combining a well-maintained Google Business Profile with clear local signals on your website drives high-intent calls and directions.",
+        "faqs": [
+          {
+            "question": "Can a B2B manufacturer benefit from local SEO?",
+            "answer": "Yes. Procurement teams frequently search by industrial area or city (such as South Mumbai, Chakan, or Peenya) to find reliable local suppliers and fabricators."
+          },
+          {
+            "question": "Should I create 50 fake city pages for every town in India?",
+            "answer": "No. Thin doorway pages with swapped city names violate search spam policies. Focus on locations where you genuinely operate or deliver."
+          }
+        ],
+        "internalLinks": [
+          {
+            "label": "SEO Services",
+            "path": "/services/seo-services"
+          },
+          {
+            "label": "Google Business Profile Setup Guide",
+            "path": "/blog/google-business-profile-setup"
+          }
+        ],
+        "references": [
+          {
+            "label": "Google — Improve Your Local Ranking",
+            "url": "https://support.google.com/business/answer/7091"
+          }
+        ],
+        "relatedSlugs": [
+          "google-business-profile-setup",
+          "how-to-rank-website-on-google",
+          "generate-business-leads-online"
+        ]
+      }
+    },
+    {
+      "slug": "how-to-choose-domain-name",
+      "title": "How to Choose the Best Domain Name for Your Business",
+      "excerpt": "Your domain name is your permanent digital address. Learn how to pick a clean, memorable name, decide between .com and .in, and protect ownership.",
+      "category": "Domains & Web Hosting",
+      "featured_image": "/src/assets/images/services/domain-registration/domain-registration-hero.webp",
+      "featured_image_alt": "Laptop displaying domain search and registration options for .com and .in",
+      "author": "Sunmarg India Editorial Team",
+      "seo_title": "How to Choose the Best Domain Name for Your Business in India | SUNMARG INDIA",
+      "seo_description": "Practical tips to pick a memorable, trustworthy domain name for your Indian business—choosing between .com and .in, avoiding trademark issues, and securing ownership.",
+      "focus_keyword": "how to choose a domain name for business",
+      "tags": [
+        "Domain Name",
+        "Branding",
+        ".com vs .in",
+        "Domain Registration"
+      ],
+      "reading_time": 3,
+      "published_at": "2026-12-06 00:00:00",
+      "content": {
+        "intro": "Changing a domain name after you have printed brochures, set up business emails, and built search authority is painful. Taking an hour to choose the right domain name upfront saves years of brand confusion.",
+        "sections": [
+          {
+            "heading": "Core Rules for a Strong Business Domain",
+            "blocks": [
+              {
+                "type": "checklist",
+                "items": [
+                  "Keep it short, easy to spell over a phone call, and free of hyphens or random numbers.",
+                  "Match your registered company or brand name as closely as possible.",
+                  "Check for existing trademarks or confusingly similar competitors before buying.",
+                  "Register the domain under your company’s own email and billing details."
+                ]
+              }
+            ]
+          },
+          {
+            "heading": ".com vs .in: Which Extension Should Indian Businesses Pick?",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "text": "If your business exports globally or plans to scale internationally, .com remains the most universally recognised extension. If your brand focuses primarily on India—or the .com is already taken—.in or .co.in is trusted, official, and widely used across Indian enterprises. Many companies register both and redirect one to the other."
+              }
+            ]
+          }
+        ],
+        "conclusion": "Choose clarity over cleverness, avoid hyphens, verify trademark availability, and always keep domain ownership in your own hands.",
+        "faqs": [
+          {
+            "question": "Does a .in domain hurt Google rankings outside India?",
+            "answer": "A .in country-code domain signals a strong India focus to search engines. If you target global markets equally, .com is generally the safer primary choice."
+          },
+          {
+            "question": "Should I register my domain for more than one year?",
+            "answer": "Multi-year registration or enabling auto-renewal prevents accidental expiry, which could otherwise take both your website and business email offline."
+          }
+        ],
+        "internalLinks": [
+          {
+            "label": "Domain Registration Services",
+            "path": "/services/domain-registration"
+          },
+          {
+            "label": "Domain vs Hosting Explained",
+            "path": "/blog/domain-vs-web-hosting"
+          }
+        ],
+        "references": [
+          {
+            "label": "NIXI — .IN Registry Information",
+            "url": "https://www.registry.in/"
+          }
+        ],
+        "relatedSlugs": [
+          "domain-vs-web-hosting",
+          "what-is-web-hosting",
+          "professional-business-email-setup"
+        ]
+      }
+    },
+    {
+      "slug": "what-is-web-hosting",
+      "title": "What Is Web Hosting? Types, Benefits and Costs",
+      "excerpt": "A plain-English explanation of web hosting, how shared, VPS, and cloud hosting work, and what Indian businesses should expect to pay for reliable infrastructure.",
+      "category": "Domains & Web Hosting",
+      "featured_image": "/src/assets/images/services/web-hosting/web-hosting-hero.webp",
+      "featured_image_alt": "Modern enterprise server infrastructure in a data centre environment",
+      "author": "Sunmarg India Editorial Team",
+      "seo_title": "What Is Web Hosting? Types, Benefits & Costs in India | SUNMARG INDIA",
+      "seo_description": "Understand what web hosting is, how shared, VPS, and cloud hosting differ, what features matter for speed and SSL security, and typical hosting costs in India.",
+      "focus_keyword": "what is web hosting",
+      "tags": [
+        "Web Hosting",
+        "Servers",
+        "Cloud Hosting",
+        "SSL"
+      ],
+      "reading_time": 3,
+      "published_at": "2026-12-07 00:00:00",
+      "content": {
+        "intro": "Every website—its code, images, product sheets, and databases—needs a computer connected to the internet 24/7 so visitors can load it anytime. That server space and connectivity is what web hosting provides.",
+        "sections": [
+          {
+            "heading": "Main Types of Web Hosting Explained",
+            "blocks": [
+              {
+                "type": "table",
+                "headers": [
+                  "Hosting Type",
+                  "How It Works",
+                  "Best Suited For"
+                ],
+                "rows": [
+                  [
+                    "Shared Hosting",
+                    "Multiple websites share one server’s CPU and RAM",
+                    "New business websites, portfolios, low-to-moderate traffic"
+                  ],
+                  [
+                    "VPS Hosting",
+                    "Dedicated virtual slice of a server with guaranteed resources",
+                    "Growing portals, busy e-commerce, custom web apps"
+                  ],
+                  [
+                    "Cloud Hosting",
+                    "Resources distributed across clustered servers for scalability",
+                    "High-traffic sites needing resilience and traffic-spike handling"
+                  ],
+                  [
+                    "Dedicated Server",
+                    "Entire physical server reserved for one organisation",
+                    "Enterprise workloads with strict isolation needs"
+                  ]
+                ]
+              }
+            ]
+          },
+          {
+            "heading": "Essential Features to Look For",
+            "blocks": [
+              {
+                "type": "list",
+                "items": [
+                  "NVMe/SSD storage for faster file reads and database queries",
+                  "Free SSL certificate support for HTTPS security",
+                  "Automated daily or weekly off-site backups",
+                  "Server locations close to your target audience (such as India or Singapore)",
+                  "Responsive technical support when configuration issues arise"
+                ]
+              }
+            ]
+          }
+        ],
+        "conclusion": "Web hosting is the engine under your website’s hood. Choosing dependable hosting with SSD storage, SSL, and reliable backups protects both your speed and your peace of mind.",
+        "faqs": [
+          {
+            "question": "Can I upgrade my hosting plan later as my traffic grows?",
+            "answer": "Yes. Most businesses start on quality shared or starter cloud hosting and upgrade to VPS or higher cloud tiers smoothly when traffic or application needs increase."
+          }
+        ],
+        "internalLinks": [
+          {
+            "label": "Web Hosting Services",
+            "path": "/services/web-hosting"
+          },
+          {
+            "label": "Domain vs Hosting Explained",
+            "path": "/blog/domain-vs-web-hosting"
+          }
+        ],
+        "references": [
+          {
+            "label": "Mozilla MDN — What is a Web Server?",
+            "url": "https://developer.mozilla.org/en-US/docs/Learn_web_development/Howto/Web_mechanics/What_is_a_web_server"
+          }
+        ],
+        "relatedSlugs": [
+          "domain-vs-web-hosting",
+          "website-security-checklist",
+          "how-to-choose-domain-name"
+        ]
+      }
+    },
+    {
+      "slug": "domain-vs-web-hosting",
+      "title": "Domain vs Hosting: What's the Difference?",
+      "excerpt": "A clear, jargon-free explanation of the difference between a domain name and web hosting—and why your website needs both to work.",
+      "category": "Domains & Web Hosting",
+      "featured_image": "/src/assets/images/hero/slide-4.webp",
+      "featured_image_alt": "Corporate digital infrastructure connecting domain names and hosting servers",
+      "author": "Sunmarg India Editorial Team",
+      "seo_title": "Domain vs Hosting: What's the Difference? (Simple Guide) | SUNMARG INDIA",
+      "seo_description": "Confused between a domain name and web hosting? Learn the exact difference with a simple real-world analogy and how both work together to run your website.",
+      "focus_keyword": "domain vs hosting",
+      "tags": [
+        "Domain vs Hosting",
+        "DNS",
+        "Website Basics",
+        "Beginners"
+      ],
+      "reading_time": 3,
+      "published_at": "2026-12-09 00:00:00",
+      "content": {
+        "intro": "If you are setting up your first business website, it is easy to mix up domain registration and web hosting because providers often sell them together. Yet they are two distinct services, and knowing the difference helps you manage renewals and migrations smoothly.",
+        "sections": [
+          {
+            "heading": "The Simple Office Analogy",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "text": "Think of your domain name (like sunmargindia.com) as your office street address—it tells people where to find you. Web hosting is the actual office building and rooms where your files, images, and pages are stored."
+              },
+              {
+                "type": "table",
+                "headers": [
+                  "Aspect",
+                  "Domain Name",
+                  "Web Hosting"
+                ],
+                "rows": [
+                  [
+                    "Role",
+                    "Human-readable web address",
+                    "Server space storing website files & data"
+                  ],
+                  [
+                    "Example",
+                    "yourcompany.in / yourcompany.com",
+                    "Linux/Cloud server with SSD storage"
+                  ],
+                  [
+                    "How They Connect",
+                    "DNS records point domain to hosting IP",
+                    "Server responds when domain is requested"
+                  ],
+                  [
+                    "Can You Buy Separately?",
+                    "Yes, at any accredited registrar",
+                    "Yes, and connect via nameservers/DNS"
+                  ]
+                ]
+              }
+            ]
+          },
+          {
+            "heading": "How DNS Connects Your Domain to Hosting",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "text": "The Domain Name System (DNS) acts like a phonebook. When a customer types your domain into Chrome, DNS translates that name into your hosting server’s IP address so your website loads in their browser."
+              }
+            ]
+          }
+        ],
+        "conclusion": "You need both a domain name and web hosting to run a live website. Keeping clear records of where each is registered ensures you never lose access during renewals or upgrades.",
+        "faqs": [
+          {
+            "question": "Can I buy a domain now and buy hosting later?",
+            "answer": "Yes. Many founders register their business domain early to secure the brand name and connect hosting when the website is ready."
+          }
+        ],
+        "internalLinks": [
+          {
+            "label": "Domain Registration",
+            "path": "/services/domain-registration"
+          },
+          {
+            "label": "Web Hosting",
+            "path": "/services/web-hosting"
+          }
+        ],
+        "references": [
+          {
+            "label": "ICANN — Beginner’s Guide to Domain Names",
+            "url": "https://www.icann.org/resources/pages/beginners-guides-2012-03-06-en"
+          }
+        ],
+        "relatedSlugs": [
+          "how-to-choose-domain-name",
+          "what-is-web-hosting",
+          "website-development-cost-india"
+        ]
+      }
+    },
+    {
+      "slug": "professional-business-email-setup",
+      "title": "How to Create a Professional Business Email Using Your Domain",
+      "excerpt": "Learn how to replace generic free email addresses with name@yourcompany.com—including domain verification, MX records, and SPF/DKIM authentication.",
+      "category": "Business Email & Google Workspace",
+      "featured_image": "/src/assets/images/services/email-hosting/email-hosting-hero.webp",
+      "featured_image_alt": "Executive laptop showing clean custom-domain business email inbox",
+      "author": "Sunmarg India Editorial Team",
+      "seo_title": "How to Create a Professional Business Email With Your Domain | SUNMARG INDIA",
+      "seo_description": "Step-by-step guide to creating custom-domain business email (name@yourcompany.com) in India—choosing a provider, configuring MX/SPF/DKIM records, and onboarding your team.",
+      "focus_keyword": "professional business email setup",
+      "tags": [
+        "Business Email",
+        "Email Hosting",
+        "DNS",
+        "Deliverability"
+      ],
+      "reading_time": 3,
+      "published_at": "2026-12-10 00:00:00",
+      "content": {
+        "intro": "Sending quotations, GST invoices, and proposals from a generic @gmail.com address makes an established business look informal. Creating a custom-domain email like sales@yourcompany.com builds instant trust and keeps client conversations under your company’s control.",
+        "sections": [
+          {
+            "heading": "What You Need Before Setting Up Business Email",
+            "blocks": [
+              {
+                "type": "list",
+                "items": [
+                  "An active registered domain name (such as yourcompany.in or yourcompany.com)",
+                  "Access to your domain’s DNS management panel",
+                  "A chosen email platform (dedicated business Email Hosting or Google Workspace)"
+                ]
+              }
+            ]
+          },
+          {
+            "heading": "Step-by-Step Setup Process",
+            "blocks": [
+              {
+                "type": "orderedList",
+                "items": [
+                  "Choose your email platform and create user mailboxes (e.g., info@, sales@, accounts@).",
+                  "Verify domain ownership by adding the TXT verification record in your DNS settings.",
+                  "Update MX (Mail Exchange) records so incoming emails route to your email provider’s servers.",
+                  "Configure SPF, DKIM, and DMARC records so your outgoing quotations land in customer inboxes rather than Spam.",
+                  "Connect mailboxes to webmail, Outlook, or mobile mail apps."
+                ]
+              }
+            ]
+          }
+        ],
+        "conclusion": "Setting up custom-domain email takes less than an hour when DNS records are configured properly—and proper SPF/DKIM authentication protects your deliverability from day one.",
+        "faqs": [
+          {
+            "question": "Will I lose my website if I change MX records for email?",
+            "answer": "No. MX records only control email routing; your website’s A/CNAME records remain untouched."
+          },
+          {
+            "question": "Can I set up role-based aliases like sales@ or info@ without paying for extra users?",
+            "answer": "Yes. Most business email providers and Google Workspace allow email aliases or groups that forward to your main inbox."
+          }
+        ],
+        "internalLinks": [
+          {
+            "label": "Email Hosting Services",
+            "path": "/services/email-hosting"
+          },
+          {
+            "label": "Google Workspace Services",
+            "path": "/services/google-workspace"
+          }
+        ],
+        "references": [
+          {
+            "label": "Google — Email Sender Guidelines (SPF, DKIM, DMARC)",
+            "url": "https://support.google.com/a/answer/81126"
+          }
+        ],
+        "relatedSlugs": [
+          "google-workspace-india",
+          "domain-vs-web-hosting",
+          "online-presence-south-mumbai-vasai-virar"
+        ]
+      }
+    },
+    {
+      "slug": "google-workspace-india",
+      "title": "Google Workspace in India: Features, Plans and Pricing",
+      "excerpt": "Everything Indian SMEs need to know about Google Workspace: custom-domain Gmail, shared Drive storage, Meet video calls, admin controls, and choosing the right plan.",
+      "category": "Business Email & Google Workspace",
+      "featured_image": "/src/assets/images/services/google-workspace/google-workspace-hero.webp",
+      "featured_image_alt": "Team collaborating on cloud documents and business email in Google Workspace",
+      "author": "Sunmarg India Editorial Team",
+      "seo_title": "Google Workspace in India: Features, Plans & Pricing Guide | SUNMARG INDIA",
+      "seo_description": "Explore Google Workspace for Indian businesses—custom Gmail, Google Drive, Meet, Docs, admin security controls, and how Business Starter and Standard plans compare.",
+      "focus_keyword": "Google Workspace India",
+      "tags": [
+        "Google Workspace",
+        "Cloud Productivity",
+        "Business Email",
+        "India"
+      ],
+      "reading_time": 3,
+      "published_at": "2026-12-11 00:00:00",
+      "content": {
+        "intro": "Google Workspace brings the familiar Gmail interface together with custom company domains, shared Drive storage, Docs, Sheets, and Google Meet under central administrative control. For growing Indian teams, it eliminates scattered personal drives and improves collaboration.",
+        "sections": [
+          {
+            "heading": "Core Tools Included in Google Workspace",
+            "blocks": [
+              {
+                "type": "list",
+                "items": [
+                  "Custom business Gmail (name@yourcompany.com) with strong spam and phishing filtering",
+                  "Google Drive cloud storage with shared team folders and permission controls",
+                  "Google Meet video conferencing and shared Team Calendars",
+                  "Google Docs, Sheets, and Slides for real-time document collaboration",
+                  "Admin Console to add/remove employee accounts and enforce 2-Step Verification"
+                ]
+              }
+            ]
+          },
+          {
+            "heading": "Comparing Common Business Tiers",
+            "blocks": [
+              {
+                "type": "callout",
+                "variant": "note",
+                "title": "Verify Current Official INR Rates Before Ordering",
+                "text": "Google periodically updates Workspace plan pricing and storage allocations in India. Always confirm current per-user monthly/annual rates on workspace.google.com or through your billing quote at the time of purchase."
+              },
+              {
+                "type": "table",
+                "headers": [
+                  "Plan Tier",
+                  "Best For",
+                  "Key Highlights"
+                ],
+                "rows": [
+                  [
+                    "Business Starter",
+                    "Small teams & startups",
+                    "Custom business email, 30 GB pooled storage per user, standard Meet"
+                  ],
+                  [
+                    "Business Standard",
+                    "Growing SMEs & agencies",
+                    "2 TB pooled storage per user, larger Meet calls, meeting recordings, Shared Drives"
+                  ],
+                  [
+                    "Business Plus",
+                    "Compliance-focused firms",
+                    "5 TB pooled storage per user, Google Vault archiving, enhanced device security"
+                  ]
+                ]
+              }
+            ]
+          }
+        ],
+        "conclusion": "Google Workspace is one of the cleanest productivity upgrades an Indian business can make—giving your team reliable email deliverability, central data ownership, and seamless collaboration.",
+        "faqs": [
+          {
+            "question": "Can I migrate old emails when moving to Google Workspace?",
+            "answer": "Yes. Existing IMAP/cPanel or Microsoft mailboxes can be migrated into Google Workspace without losing historical client threads."
+          },
+          {
+            "question": "What happens to company files if an employee leaves?",
+            "answer": "With Google Workspace Admin Console and Shared Drives, the business retains ownership of emails and documents and can transfer or suspend the account cleanly."
+          }
+        ],
+        "internalLinks": [
+          {
+            "label": "Google Workspace Solutions",
+            "path": "/services/google-workspace"
+          },
+          {
+            "label": "Professional Business Email Setup",
+            "path": "/blog/professional-business-email-setup"
+          }
+        ],
+        "references": [
+          {
+            "label": "Google Workspace Official Plans (India)",
+            "url": "https://workspace.google.com/intl/en_in/pricing.html"
+          }
+        ],
+        "relatedSlugs": [
+          "professional-business-email-setup",
+          "website-security-checklist",
+          "online-presence-south-mumbai-vasai-virar"
+        ]
+      }
+    },
+    {
+      "slug": "iso-9001-certification-india",
+      "title": "How to Get ISO 9001:2015 Certification in India",
+      "excerpt": "Understand the practical steps to prepare for ISO 9001:2015 certification in India—from gap assessment and QMS documentation to independent certification audits.",
+      "category": "ISO Certification",
+      "featured_image": "/src/assets/images/services/iso-certification/iso-certification-hero.webp",
+      "featured_image_alt": "Corporate quality management documentation and ISO 9001 preparation meeting",
+      "author": "Sunmarg India Editorial Team",
+      "seo_title": "How to Get ISO 9001:2015 Certification in India: Process & Steps | SUNMARG INDIA",
+      "seo_description": "A clear guide to getting ISO 9001:2015 certification in India—covering eligibility, documentation, gap analysis, internal audit, and accredited certification body audits.",
+      "focus_keyword": "how to get ISO 9001:2015 certification in India",
+      "tags": [
+        "ISO 9001:2015",
+        "Quality Management",
+        "Compliance",
+        "India"
+      ],
+      "reading_time": 3,
+      "published_at": "2026-12-13 00:00:00",
+      "content": {
+        "intro": "ISO 9001:2015 is the world’s most widely recognised Quality Management System (QMS) standard. Whether you are a manufacturer bidding for PSU/corporate tenders or a service firm strengthening internal processes, preparing systematically makes certification smooth and genuinely useful.",
+        "sections": [
+          {
+            "heading": "Who Can Apply for ISO 9001:2015?",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "text": "Any organisation—startup, MSME, proprietorship, LLP, private limited company, manufacturer, or service provider—can implement ISO 9001:2015 regardless of size or sector."
+              }
+            ]
+          },
+          {
+            "heading": "Step-by-Step ISO 9001:2015 Certification Journey",
+            "blocks": [
+              {
+                "type": "orderedList",
+                "items": [
+                  "Gap Analysis: Review your current operational workflows against ISO 9001:2015 clauses.",
+                  "QMS Documentation: Prepare quality policy, objectives, standard operating procedures (SOPs), and process records.",
+                  "Implementation & Staff Awareness: Apply documented procedures across daily operations.",
+                  "Internal Audit & Management Review: Verify compliance internally and resolve non-conformities.",
+                  "External Audit (Stage 1 & Stage 2): An independent accredited certification body audits your documentation and implementation before issuing the certificate."
+                ]
+              },
+              {
+                "type": "callout",
+                "variant": "note",
+                "title": "Important Distinction: Consultancy vs. Accredited Certification Body",
+                "text": "Consultants (including Sunmarg India) assist with documentation, process readiness, and audit coordination, while the actual ISO certificate is issued independently by an accredited certification body after a successful audit."
+              }
+            ]
+          }
+        ],
+        "conclusion": "Treat ISO 9001:2015 as a practical system for consistent quality rather than just a wall certificate—and always verify that your chosen certification body holds recognised accreditation.",
+        "faqs": [
+          {
+            "question": "How long is an ISO 9001:2015 certificate valid?",
+            "answer": "Typically, ISO 9001:2015 certification follows a three-year cycle with annual surveillance audits to confirm ongoing compliance."
+          },
+          {
+            "question": "How much time does preparation usually take?",
+            "answer": "For small and mid-sized businesses with clear workflows, documentation and audit preparation commonly take 3 to 6 weeks depending on team readiness."
+          }
+        ],
+        "internalLinks": [
+          {
+            "label": "ISO Certification Consultancy",
+            "path": "/certification/iso-certification"
+          },
+          {
+            "label": "Certification Overview",
+            "path": "/certification"
+          }
+        ],
+        "references": [
+          {
+            "label": "ISO — ISO 9001 Quality Management Standard",
+            "url": "https://www.iso.org/standard/62085.html"
+          }
+        ],
+        "relatedSlugs": [
+          "what-is-iso-certification",
+          "how-to-create-business-website",
+          "generate-business-leads-online"
+        ]
+      }
+    },
+    {
+      "slug": "what-is-iso-certification",
+      "title": "What Is ISO Certification? Benefits for Indian Businesses and MSMEs",
+      "excerpt": "A clear introduction to ISO standards, why Indian MSMEs and exporters pursue ISO certification, and which standards apply to different industries.",
+      "category": "ISO Certification",
+      "featured_image": "/src/assets/images/industries/healthcare.webp",
+      "featured_image_alt": "Quality assurance and compliance inspection in an Indian enterprise",
+      "author": "Sunmarg India Editorial Team",
+      "seo_title": "What Is ISO Certification? Benefits for Indian MSMEs | SUNMARG INDIA",
+      "seo_description": "Learn what ISO certification means, popular ISO standards in India (9001, 14001, 45001, 27001), and how certification helps MSMEs win tenders and B2B trust.",
+      "focus_keyword": "what is ISO certification",
+      "tags": [
+        "ISO Certification",
+        "MSME",
+        "B2B Tenders",
+        "Quality"
+      ],
+      "reading_time": 3,
+      "published_at": "2026-12-14 00:00:00",
+      "content": {
+        "intro": "The International Organization for Standardization (ISO) publishes globally recognised benchmarks for quality, safety, environmental care, and information security. For Indian MSMEs, ISO certification signals to domestic buyers, corporates, and export clients that your processes meet structured international standards.",
+        "sections": [
+          {
+            "heading": "Common ISO Standards Used in India",
+            "blocks": [
+              {
+                "type": "table",
+                "headers": [
+                  "Standard",
+                  "Focus Area",
+                  "Common Adopters"
+                ],
+                "rows": [
+                  [
+                    "ISO 9001:2015",
+                    "Quality Management System (QMS)",
+                    "Manufacturers, traders, service firms, IT agencies"
+                  ],
+                  [
+                    "ISO 14001:2015",
+                    "Environmental Management",
+                    "Factories, chemical, packaging, industrial units"
+                  ],
+                  [
+                    "ISO 45001:2018",
+                    "Occupational Health & Safety",
+                    "Engineering, construction, heavy manufacturing"
+                  ],
+                  [
+                    "ISO/IEC 27001",
+                    "Information Security Management",
+                    "Software, SaaS, BPO, data-handling enterprises"
+                  ]
+                ]
+              }
+            ]
+          },
+          {
+            "heading": "Key Business Benefits for MSMEs",
+            "blocks": [
+              {
+                "type": "list",
+                "items": [
+                  "Eligibility for government, PSU, and corporate vendor registrations and tenders",
+                  "Clearer internal SOPs, fewer rework errors, and better accountability",
+                  "Stronger buyer confidence when pitching export or enterprise clients"
+                ]
+              }
+            ]
+          }
+        ],
+        "conclusion": "ISO certification helps growing Indian businesses bridge the trust gap with larger enterprise and export buyers while bringing discipline to daily operations.",
+        "faqs": [
+          {
+            "question": "Is ISO certification mandatory for all businesses in India?",
+            "answer": "For most sectors it is voluntary, though many corporate vendor empanelments, PSU tenders, and export buyers require ISO 9001 or industry-specific standards as a pre-qualification."
+          }
+        ],
+        "internalLinks": [
+          {
+            "label": "ISO Certification Services",
+            "path": "/services/iso-certification"
+          },
+          {
+            "label": "MSME / Udyam Registration",
+            "path": "/certification/msme-registration"
+          }
+        ],
+        "references": [
+          {
+            "label": "ISO — About Standards & Certification",
+            "url": "https://www.iso.org/certification.html"
+          }
+        ],
+        "relatedSlugs": [
+          "iso-9001-certification-india",
+          "website-development-cost-india",
+          "generate-business-leads-online"
+        ]
+      }
+    },
+    {
+      "slug": "social-media-marketing-cost-india",
+      "title": "Social Media Marketing Cost in India: Packages and Services",
+      "excerpt": "What does social media management cost in India? Compare typical agency retainers, content deliverables, and how paid ad budgets fit alongside organic posting.",
+      "category": "Social Media Marketing",
+      "featured_image": "/src/assets/images/services/social-media-marketing/social-media-hero.webp",
+      "featured_image_alt": "Creative social media content planning and campaign analytics workspace",
+      "author": "Sunmarg India Editorial Team",
+      "seo_title": "Social Media Marketing Cost in India: Packages & Services | SUNMARG INDIA",
+      "seo_description": "Understand typical social media marketing costs in India, what monthly retainers cover across Instagram, LinkedIn, and Facebook, and how ad spend is budgeted separately.",
+      "focus_keyword": "social media marketing cost in India",
+      "tags": [
+        "Social Media Pricing",
+        "Instagram",
+        "LinkedIn",
+        "Digital Marketing"
+      ],
+      "reading_time": 3,
+      "published_at": "2026-12-15 00:00:00",
+      "content": {
+        "intro": "Social media marketing pricing in India depends heavily on how many platforms you target, whether you need graphic design, short-form video reels, copywriting, or paid Meta/LinkedIn ad management. Knowing the difference between agency management fees and paid ad spend prevents budget confusion.",
+        "sections": [
+          {
+            "heading": "Typical Monthly Retainer Ranges in India",
+            "blocks": [
+              {
+                "type": "table",
+                "headers": [
+                  "Scope Level",
+                  "Typical Deliverables",
+                  "Estimated Agency Fee (INR)"
+                ],
+                "rows": [
+                  [
+                    "Starter Presence",
+                    "8–12 static/carousel posts, captions, basic hashtag & calendar planning",
+                    "₹10,000 – ₹18,000 / month"
+                  ],
+                  [
+                    "Growth Brand Package",
+                    "12–16 creatives + short reels, LinkedIn/Instagram management, monthly insights",
+                    "₹18,000 – ₹35,000 / month"
+                  ],
+                  [
+                    "Performance + Paid Campaigns",
+                    "Content + Meta/LinkedIn ad creative testing, audience setup, lead tracking",
+                    "₹30,000 – ₹60,000+ / month (excl. ad spend)"
+                  ]
+                ]
+              },
+              {
+                "type": "callout",
+                "variant": "tip",
+                "title": "Keep Agency Fees and Ad Spend Separate",
+                "text": "Paid ad budgets (paid directly to Meta or LinkedIn) are always separate from the agency’s creative and management fee."
+              }
+            ]
+          }
+        ],
+        "conclusion": "Consistent, well-designed social media builds brand recall and supports your sales team. Choose a package aligned with where your actual buyers spend time—LinkedIn for B2B, Instagram/Facebook for consumer and local brands.",
+        "faqs": [
+          {
+            "question": "Which platform is best for B2B manufacturers in India?",
+            "answer": "LinkedIn is typically strongest for B2B procurement and corporate outreach, while Instagram and YouTube Shorts also work well for showcasing factory capabilities and product demonstrations."
+          }
+        ],
+        "internalLinks": [
+          {
+            "label": "Social Media Marketing Services",
+            "path": "/services/social-media-marketing"
+          },
+          {
+            "label": "Digital Marketing for Thane Small Businesses",
+            "path": "/blog/digital-marketing-small-businesses-thane"
+          }
+        ],
+        "references": [
+          {
+            "label": "Meta Business Help Center",
+            "url": "https://www.facebook.com/business/help"
+          }
+        ],
+        "relatedSlugs": [
+          "digital-marketing-small-businesses-thane",
+          "google-ads-cost-india",
+          "generate-business-leads-online"
+        ]
+      }
+    },
+    {
+      "slug": "google-ads-cost-india",
+      "title": "Google Ads Cost in India: Budget, CPC and Campaign Planning",
+      "excerpt": "How much should an Indian business budget for Google Ads? Understand CPC bidding, daily budget planning, negative keywords, and landing page conversion.",
+      "category": "Google Ads & Paid Marketing",
+      "featured_image": "/src/assets/images/services/google-ads/google-ads-hero.webp",
+      "featured_image_alt": "Digital advertising analytics workspace reviewing Google Ads campaign metrics",
+      "author": "Sunmarg India Editorial Team",
+      "seo_title": "Google Ads Cost in India: Budget, CPC & Campaign Guide | SUNMARG INDIA",
+      "seo_description": "Learn how Google Ads pricing works in India—daily budgets, cost-per-click (CPC) factors, keyword match types, and how to avoid wasted ad spend.",
+      "focus_keyword": "Google Ads cost in India",
+      "tags": [
+        "Google Ads",
+        "PPC",
+        "Ad Budget",
+        "Lead Generation"
+      ],
+      "reading_time": 3,
+      "published_at": "2026-12-17 00:00:00",
+      "content": {
+        "intro": "Google Ads works on a pay-per-click (PPC) auction model—you set your own daily budget and pay only when a user clicks your ad. In India, cost-per-click varies dramatically by industry, city, and keyword intent, so smart campaign structure matters far more than simply increasing spend.",
+        "sections": [
+          {
+            "heading": "What Determines Your Google Ads Cost?",
+            "blocks": [
+              {
+                "type": "list",
+                "items": [
+                  "Keyword Competition & Commercial Intent (e.g., B2B industrial machinery vs. local repairs)",
+                  "Geographic Targeting (pan-India vs. Mumbai or South Mumbai only)",
+                  "Quality Score (ad relevance, expected click-through rate, and landing page experience)",
+                  "Match Types & Negative Keywords (filtering out \"jobs\", \"free\", or irrelevant searches)"
+                ]
+              }
+            ]
+          },
+          {
+            "heading": "Practical Budget Planning for Indian Businesses",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "text": "For local service businesses, starting test budgets often range from ₹15,000 to ₹30,000 per month in ad spend so the campaign gathers enough clicks to evaluate lead cost. Competitive B2B or pan-India categories typically require higher budgets."
+              },
+              {
+                "type": "callout",
+                "variant": "note",
+                "title": "Never Send Ad Clicks to a Slow or Unclear Homepage",
+                "text": "Paid clicks cost money. Always send traffic to a dedicated, fast-loading landing page that matches the exact search query and makes calling or submitting an enquiry effortless."
+              }
+            ]
+          }
+        ],
+        "conclusion": "Well-structured Google Search campaigns with tight geographic targeting, negative keywords, and conversion tracking turn ad spend into measurable enquiries.",
+        "faqs": [
+          {
+            "question": "Can I pause or adjust my Google Ads budget anytime?",
+            "answer": "Yes. Google Ads gives you full control to adjust daily budgets, pause campaigns, or refine targeting whenever your business capacity changes."
+          }
+        ],
+        "internalLinks": [
+          {
+            "label": "Google Ads Services",
+            "path": "/services/google-ads"
+          },
+          {
+            "label": "SEO vs Google Ads Comparison",
+            "path": "/blog/seo-vs-google-ads"
+          }
+        ],
+        "references": [
+          {
+            "label": "Google Ads — How Bidding & Budgets Work",
+            "url": "https://ads.google.com/intl/en_in/home/how-it-works/"
+          }
+        ],
+        "relatedSlugs": [
+          "seo-vs-google-ads",
+          "generate-business-leads-online",
+          "website-not-getting-customers"
+        ]
+      }
+    },
+    {
+      "slug": "seo-vs-google-ads",
+      "title": "SEO vs Google Ads: Which Is Better for Your Business?",
+      "excerpt": "Need leads this week or building long-term search equity? Compare SEO and Google Ads across speed, budget control, and compounding ROI.",
+      "category": "Google Ads & Paid Marketing",
+      "featured_image": "/src/assets/images/industries/corporate.webp",
+      "featured_image_alt": "Business strategists comparing organic SEO growth and paid search advertising",
+      "author": "Sunmarg India Editorial Team",
+      "seo_title": "SEO vs Google Ads: Which Is Better for Your Business in India? | SUNMARG INDIA",
+      "seo_description": "Compare SEO and Google Ads for Indian businesses—speed to leads, long-term cost efficiency, click trust, and how to combine both channels smartly.",
+      "focus_keyword": "SEO vs Google Ads",
+      "tags": [
+        "SEO vs Google Ads",
+        "Search Marketing",
+        "ROI",
+        "Lead Generation"
+      ],
+      "reading_time": 3,
+      "published_at": "2026-12-18 00:00:00",
+      "content": {
+        "intro": "Business owners often ask whether they should invest in SEO or run Google Ads. Because both put your website in front of people actively searching on Google, the right answer depends on your timeline, budget, and growth stage.",
+        "sections": [
+          {
+            "heading": "SEO vs. Google Ads: Head-to-Head Comparison",
+            "blocks": [
+              {
+                "type": "table",
+                "headers": [
+                  "Factor",
+                  "SEO (Organic Search)",
+                  "Google Ads (Paid Search)"
+                ],
+                "rows": [
+                  [
+                    "Time to Visibility",
+                    "Gradual (typically 3–6+ months for competitive terms)",
+                    "Immediate once campaigns are approved"
+                  ],
+                  [
+                    "Cost Structure",
+                    "Ongoing content & technical optimisation investment",
+                    "Pay per click; traffic stops when budget pauses"
+                  ],
+                  [
+                    "Long-Term Compounding",
+                    "High—strong pages continue attracting clicks organically",
+                    "None—each click requires active ad spend"
+                  ],
+                  [
+                    "Targeting Precision",
+                    "Driven by content relevance & search intent",
+                    "Exact control over cities, schedules, and keywords"
+                  ]
+                ]
+              }
+            ]
+          },
+          {
+            "heading": "Why Combining Both Often Works Best",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "text": "Use Google Ads to capture immediate enquiries for your highest-margin services while your SEO foundation builds organic authority in the background. Over time, keyword conversion data from Google Ads also reveals which search terms actually turn into paying customers—guiding smarter SEO priorities."
+              }
+            ]
+          }
+        ],
+        "conclusion": "Google Ads wins on speed and precision; SEO wins on long-term compounding trust. Together, they cover both immediate enquiry needs and sustainable organic growth.",
+        "faqs": [
+          {
+            "question": "Does running Google Ads directly improve my organic SEO rankings?",
+            "answer": "No—paid ad spend does not directly boost organic rankings. However, landing page improvements and keyword insights from Ads often support better SEO decisions."
+          }
+        ],
+        "internalLinks": [
+          {
+            "label": "SEO Services",
+            "path": "/services/seo-services"
+          },
+          {
+            "label": "Google Ads Services",
+            "path": "/services/google-ads"
+          }
+        ],
+        "references": [
+          {
+            "label": "Google Search Central — Organic vs Paid Results",
+            "url": "https://developers.google.com/search/docs/fundamentals/how-search-works"
+          }
+        ],
+        "relatedSlugs": [
+          "google-ads-cost-india",
+          "seo-services-cost-india",
+          "how-to-rank-website-on-google"
+        ]
+      }
+    },
+    {
+      "slug": "google-business-profile-setup",
+      "title": "How to Set Up and Optimise a Google Business Profile",
+      "excerpt": "Step-by-step instructions to verify and optimise your Google Business Profile so local customers can find your address, call you, and read real reviews.",
+      "category": "Website Security & Business Growth",
+      "featured_image": "/src/assets/images/hero/slide-3.webp",
+      "featured_image_alt": "Local business visibility and Google Business Profile optimisation strategy",
+      "author": "Sunmarg India Editorial Team",
+      "seo_title": "How to Set Up & Optimise a Google Business Profile in India | SUNMARG INDIA",
+      "seo_description": "Complete guide to creating, verifying, and optimising your Google Business Profile in India—categories, photos, services, Q&A, and review management.",
+      "focus_keyword": "Google Business Profile setup",
+      "tags": [
+        "Google Business Profile",
+        "Local SEO",
+        "Google Maps",
+        "Small Business"
+      ],
+      "reading_time": 3,
+      "published_at": "2026-12-19 00:00:00",
+      "content": {
+        "intro": "When Indian customers search for a nearby office, clinic, agency, or supplier, your Google Business Profile (formerly Google My Business) is often the very first thing they see—above organic website links. Setting it up accurately is free and high-impact.",
+        "sections": [
+          {
+            "heading": "Setup & Verification Steps",
+            "blocks": [
+              {
+                "type": "orderedList",
+                "items": [
+                  "Sign in at business.google.com using your official company Google account.",
+                  "Enter your exact legal/brand business name—do not stuff extra city or service keywords into the name.",
+                  "Select the most accurate Primary Category and relevant secondary categories.",
+                  "Add your exact office address (for walk-in offices) or service areas, plus working phone and website URL.",
+                  "Complete verification (video, phone, or postcard as offered by Google)."
+                ]
+              }
+            ]
+          },
+          {
+            "heading": "Ongoing Optimisation Checklist",
+            "blocks": [
+              {
+                "type": "checklist",
+                "items": [
+                  "Upload real, sharp photos of your office, team, or products",
+                  "List your core services with concise descriptions",
+                  "Keep holiday and business hours updated",
+                  "Respond politely to every customer review"
+                ]
+              }
+            ]
+          }
+        ],
+        "conclusion": "A complete, accurate Google Business Profile builds immediate local credibility and drives direct calls, website visits, and map directions.",
+        "faqs": [
+          {
+            "question": "Can I add keywords to my business name on Google Business Profile?",
+            "answer": "No. Google’s guidelines require using your real-world business name; adding extra keywords can trigger profile suspension."
+          }
+        ],
+        "internalLinks": [
+          {
+            "label": "SEO Services",
+            "path": "/services/seo-services"
+          },
+          {
+            "label": "Local SEO in India",
+            "path": "/blog/local-seo-india"
+          }
+        ],
+        "references": [
+          {
+            "label": "Google Business Profile Guidelines",
+            "url": "https://support.google.com/business/answer/3038177"
+          }
+        ],
+        "relatedSlugs": [
+          "local-seo-india",
+          "digital-marketing-small-businesses-thane",
+          "how-to-rank-website-on-google"
+        ]
+      }
+    },
+    {
+      "slug": "generate-business-leads-online",
+      "title": "How to Generate More Online Leads for Your Business",
+      "excerpt": "Learn how Indian businesses turn website visitors into qualified phone calls, WhatsApp enquiries, and quotation requests without relying on gimmicks.",
+      "category": "Website Security & Business Growth",
+      "featured_image": "/src/assets/images/hero/slide-1.webp",
+      "featured_image_alt": "High-converting digital business website designed for lead generation",
+      "author": "Sunmarg India Editorial Team",
+      "seo_title": "How to Generate More Online Leads for Your Business in India | SUNMARG INDIA",
+      "seo_description": "Proven ways to generate consistent B2B and local business leads online in India—combining high-intent landing pages, SEO, WhatsApp/call CTAs, and Google Ads.",
+      "focus_keyword": "how to generate business leads online",
+      "tags": [
+        "Lead Generation",
+        "Conversion",
+        "B2B Growth",
+        "Digital Strategy"
+      ],
+      "reading_time": 3,
+      "published_at": "2026-12-20 00:00:00",
+      "content": {
+        "intro": "Generating online leads consistently requires two halves working together: bringing the right high-intent buyers to your website, and making it effortless for them to contact you once they arrive.",
+        "sections": [
+          {
+            "heading": "1. Match Landing Pages to Specific Buyer Queries",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "text": "Instead of sending everyone to a generic homepage, build dedicated pages for each core service or product category with clear specifications, industries served, and a direct enquiry form."
+              }
+            ]
+          },
+          {
+            "heading": "2. Offer Friction-Free Contact Options",
+            "blocks": [
+              {
+                "type": "list",
+                "items": [
+                  "Click-to-call phone numbers for urgent B2B buyers",
+                  "Direct WhatsApp enquiry button for quick specification sharing",
+                  "Short quote form asking only essential details (Name, Phone/Email, Requirement)"
+                ]
+              }
+            ]
+          },
+          {
+            "heading": "3. Pair Organic SEO With Targeted Search Ads",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "text": "Use Google Search Ads for immediate high-intent enquiries while building long-term organic visibility through technical SEO and helpful educational articles."
+              }
+            ]
+          }
+        ],
+        "conclusion": "Sustainable lead generation comes from clear service pages, fast response times, and consistent visibility where buyers actively search.",
+        "faqs": [
+          {
+            "question": "How fast should a business respond to online enquiries?",
+            "answer": "Responding within 15–30 minutes during business hours dramatically improves conversion rates compared to replying a day or two later."
+          }
+        ],
+        "internalLinks": [
+          {
+            "label": "Website Development Services",
+            "path": "/services/website-development"
+          },
+          {
+            "label": "Google Ads Services",
+            "path": "/services/google-ads"
+          }
+        ],
+        "references": [
+          {
+            "label": "Google — Think with Google Marketing Insights",
+            "url": "https://www.thinkwithgoogle.com/"
+          }
+        ],
+        "relatedSlugs": [
+          "website-not-getting-customers",
+          "seo-vs-google-ads",
+          "digital-marketing-small-businesses-thane"
+        ]
+      }
+    },
+    {
+      "slug": "website-security-checklist",
+      "title": "How to Secure Your Business Website: Essential Security Checklist",
+      "excerpt": "A practical, non-technical security checklist every Indian business owner should verify to prevent website defacement, spam injections, and accidental downtime.",
+      "category": "Website Security & Business Growth",
+      "featured_image": "/src/assets/images/services/web-hosting/web-hosting-hero.webp",
+      "featured_image_alt": "Secure server infrastructure protecting business websites and data",
+      "author": "Sunmarg India Editorial Team",
+      "seo_title": "Website Security Checklist for Indian Businesses | SUNMARG INDIA",
+      "seo_description": "Protect your company website from downtime, malware, and data leaks with this practical website security checklist covering HTTPS, backups, 2FA, and DNS locks.",
+      "focus_keyword": "website security checklist",
+      "tags": [
+        "Website Security",
+        "SSL",
+        "Backups",
+        "Maintenance"
+      ],
+      "reading_time": 3,
+      "published_at": "2026-12-21 00:00:00",
+      "content": {
+        "intro": "Website security is not only for banks and e-commerce giants. Small business websites are frequently targeted by automated bots looking for outdated plugins, weak passwords, or expired SSL certificates—which can trigger browser warnings and drive customers away.",
+        "sections": [
+          {
+            "heading": "Essential Security Checklist",
+            "blocks": [
+              {
+                "type": "checklist",
+                "items": [
+                  "Enforce HTTPS across every page with a valid, auto-renewing SSL/TLS certificate",
+                  "Enable Two-Factor Authentication (2FA) on domain registrar, hosting, and CMS admin logins",
+                  "Turn on domain registrar lock and auto-renewal so your domain cannot expire or be transferred silently",
+                  "Schedule automated off-site backups and test restoration periodically",
+                  "Keep CMS core, themes, plugins, and npm dependencies updated",
+                  "Protect contact forms with spam filtering and server-side validation"
+                ]
+              }
+            ]
+          }
+        ],
+        "conclusion": "Most website security incidents are preventable with strong passwords, 2FA, SSL enforcement, timely updates, and dependable off-site backups.",
+        "faqs": [
+          {
+            "question": "Does HTTPS affect Google Search rankings?",
+            "answer": "Yes. HTTPS has been a confirmed lightweight ranking signal for years, and modern browsers prominently warn users away from non-HTTPS sites."
+          }
+        ],
+        "internalLinks": [
+          {
+            "label": "Web Hosting Services",
+            "path": "/services/web-hosting"
+          },
+          {
+            "label": "Domain Registration",
+            "path": "/services/domain-registration"
+          }
+        ],
+        "references": [
+          {
+            "label": "OWASP — Web Security Best Practices",
+            "url": "https://owasp.org/www-project-top-ten/"
+          }
+        ],
+        "relatedSlugs": [
+          "what-is-web-hosting",
+          "how-to-choose-domain-name",
+          "website-development-seo-navi-mumbai"
+        ]
+      }
+    },
+    {
+      "slug": "choose-website-development-company-mumbai",
+      "title": "How to Choose the Right Website Development Company in Mumbai",
+      "excerpt": "Evaluating website design services in Mumbai? Learn how to compare proposals, verify domain/hosting ownership, check technical SEO foundations, and avoid hidden maintenance costs.",
+      "category": "Website Development",
+      "featured_image": "/src/assets/images/services/website-development/website-development-hero.webp",
+      "featured_image_alt": "Professional website development workstation for Mumbai business clients",
+      "author": "Sunmarg India Editorial Team",
+      "seo_title": "How to Choose a Website Development Company in Mumbai | SUNMARG INDIA",
+      "seo_description": "Practical checklist to choose a reliable website development company in Mumbai—evaluating mobile UX, technical SEO foundations, hosting ownership, pricing clarity, and ongoing support.",
+      "focus_keyword": "website development company in Mumbai",
+      "tags": [
+        "Mumbai",
+        "Website Development",
+        "Agency Guide",
+        "Web Design"
+      ],
+      "reading_time": 3,
+      "published_at": "2026-12-23 00:00:00",
+      "content": {
+        "intro": "Mumbai has hundreds of freelancers and digital agencies offering website design—ranging from ₹8,000 template setups to full-scale corporate builds. Choosing the right website development company in Mumbai comes down to transparency, mobile performance, technical SEO readiness, and dependable post-launch support.",
+        "sections": [
+          {
+            "heading": "1. Clarify Your Business Website Requirements First",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "text": "Before requesting quotes, define whether you need a corporate profile, a B2B product catalogue with spec sheets, or an e-commerce storefront. Clear requirements help professional website developers in Mumbai give accurate timelines and pricing."
+              }
+            ]
+          },
+          {
+            "heading": "2. Check Mobile Responsiveness and Technical SEO Foundations",
+            "blocks": [
+              {
+                "type": "checklist",
+                "items": [
+                  "Clean mobile layout tested across smartphone screen sizes without horizontal overflow",
+                  "Semantic headings (one clear H1, structured H2/H3s) and unique page titles",
+                  "Optimised WebP images and fast loading speeds for mobile data connections",
+                  "SSL (HTTPS) configuration, XML sitemap, and working enquiry/WhatsApp CTAs"
+                ]
+              }
+            ]
+          },
+          {
+            "heading": "3. Verify Domain, Hosting, and Post-Launch Maintenance Terms",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "text": "Always ensure your domain name and hosting account are registered in your company’s name. Ask upfront what post-launch support covers—such as security updates, backups, and minor content edits—so there are no surprises after launch."
+              }
+            ]
+          },
+          {
+            "heading": "4. Essential Questions to Ask Before Hiring",
+            "blocks": [
+              {
+                "type": "orderedList",
+                "items": [
+                  "Can we review live client websites you have designed and launched?",
+                  "Who owns the domain, hosting credentials, and website source files?",
+                  "Are on-page SEO basics, mobile testing, and contact form notifications included?",
+                  "What is the realistic timeline from design approval to live launch?"
+                ]
+              }
+            ]
+          }
+        ],
+        "conclusion": "The right Mumbai web development partner focuses on clarity, speed, and measurable business enquiries rather than flashy templates. Review live work, confirm ownership, and align on deliverables before signing.",
+        "faqs": [
+          {
+            "question": "How long does business website development in Mumbai usually take?",
+            "answer": "A standard corporate website typically takes 2 to 4 weeks once company details, service text, and photographs are ready."
+          },
+          {
+            "question": "Can Sunmarg India meet in person in Mumbai?",
+            "answer": "Yes. Our office is in Khetwadi, Girgaon (Charni Road East), South Mumbai, and we also coordinate smoothly via video calls across Mumbai."
+          }
+        ],
+        "internalLinks": [
+          {
+            "label": "Website Development Services",
+            "path": "/services/website-development"
+          },
+          {
+            "label": "Website Development in South Mumbai",
+            "path": "/website-development-south-mumbai"
+          },
+          {
+            "label": "Contact Sunmarg India",
+            "path": "/contact"
+          }
+        ],
+        "references": [
+          {
+            "label": "Google Search Central — SEO Starter Guide",
+            "url": "https://developers.google.com/search/docs/fundamentals/seo-starter-guide"
+          }
+        ],
+        "relatedSlugs": [
+          "website-development-cost-india",
+          "how-to-create-business-website",
+          "website-development-seo-navi-mumbai"
+        ]
+      }
+    },
+    {
+      "slug": "seo-services-pune-google-visibility",
+      "title": "SEO Services in Pune: How Local Businesses Can Improve Their Google Visibility",
+      "excerpt": "A practical guide for Pune businesses and manufacturers on strengthening technical SEO, structuring service pages, aligning Google Business Profile, and measuring Search Console progress.",
+      "category": "SEO & Organic Growth",
+      "featured_image": "/src/assets/images/services/seo-services/seo-services-hero.webp",
+      "featured_image_alt": "SEO analytics and organic search visibility strategy for Pune businesses",
+      "author": "Sunmarg India Editorial Team",
+      "seo_title": "SEO Services in Pune: Improve Google Visibility | SUNMARG INDIA",
+      "seo_description": "How Pune businesses, Pimpri-Chinchwad manufacturers, and consultants can improve organic Google visibility using technical SEO, local search alignment, and helpful content.",
+      "focus_keyword": "SEO services in Pune",
+      "tags": [
+        "Pune",
+        "SEO Services",
+        "Local SEO",
+        "Google Visibility"
+      ],
+      "reading_time": 3,
+      "published_at": "2026-12-23 00:00:00",
+      "content": {
+        "intro": "From engineering and automotive suppliers in Pimpri-Chinchwad and Chakan to IT consultancies and clinics in Baner, Kothrud, and Viman Nagar, Pune businesses face growing online competition. Improving Google visibility requires disciplined technical SEO and genuinely useful pages—never overnight ranking promises.",
+        "sections": [
+          {
+            "heading": "1. Fix Technical Crawlability and Mobile Speed First",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "text": "Before publishing new pages, verify that Google can crawl your existing website cleanly. Check Google Search Console for indexing errors, broken links, missing canonical tags, and slow mobile Core Web Vitals."
+              }
+            ]
+          },
+          {
+            "heading": "2. Map Local and B2B Search Intent Accurately",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "text": "Organise each core product or service onto its own descriptive URL rather than cramming everything onto one page. Use natural headings and clear technical specifications so procurement buyers and local customers find exact answers."
+              }
+            ]
+          },
+          {
+            "heading": "3. Google Business Profile Eligibility and Accuracy",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "text": "Businesses with a verified physical office or walk-in facility in Pune should maintain an accurate Google Business Profile with matching Name, Address, and Phone details. Never create fake addresses or duplicate profiles."
+              }
+            ]
+          },
+          {
+            "heading": "4. Measure Real Progress in Search Console and GA4",
+            "blocks": [
+              {
+                "type": "list",
+                "items": [
+                  "Track indexed pages, impressions, and non-branded clicks in Google Search Console.",
+                  "Monitor organic landing page visits and genuine contact-form or phone-click events in GA4.",
+                  "Treat any agency guaranteeing #1 rankings in weeks as a red flag."
+                ]
+              }
+            ]
+          }
+        ],
+        "conclusion": "Sustainable SEO for Pune businesses combines clean technical architecture, clear service pages, accurate local profiles, and consistent measurement over months.",
+        "faqs": [
+          {
+            "question": "Can Sunmarg India manage SEO remotely for Pune businesses?",
+            "answer": "Yes. From our Mumbai headquarters, we serve Pune businesses with technical audits, on-page implementation, and monthly Search Console reporting."
+          }
+        ],
+        "internalLinks": [
+          {
+            "label": "SEO Services",
+            "path": "/services/seo-services"
+          },
+          {
+            "label": "SEO Services for Pune",
+            "path": "/seo-services-pune"
+          },
+          {
+            "label": "Contact Us",
+            "path": "/contact"
+          }
+        ],
+        "references": [
+          {
+            "label": "Google Search Essentials",
+            "url": "https://developers.google.com/search/docs/essentials"
+          }
+        ],
+        "relatedSlugs": [
+          "seo-services-cost-india",
+          "how-to-rank-website-on-google",
+          "local-seo-india"
+        ]
+      }
+    },
+    {
+      "slug": "digital-marketing-small-businesses-thane",
+      "title": "Digital Marketing for Small Businesses in Thane: A Practical Guide",
+      "excerpt": "How small businesses, clinics, and Wagle Estate units in Thane can combine a clear website, local SEO, social media, and focused Google Ads without wasting budget.",
+      "category": "Social Media Marketing",
+      "featured_image": "/src/assets/images/services/social-media-marketing/social-media-hero.webp",
+      "featured_image_alt": "Digital marketing and social media planning for Thane small businesses",
+      "author": "Sunmarg India Editorial Team",
+      "seo_title": "Digital Marketing for Small Businesses in Thane | SUNMARG INDIA",
+      "seo_description": "Practical digital marketing guide for Thane small businesses—combining a fast website, SEO, social media, and targeted Google Ads aligned with your budget.",
+      "focus_keyword": "digital marketing services in Thane",
+      "tags": [
+        "Thane",
+        "Digital Marketing",
+        "Small Business",
+        "SEO"
+      ],
+      "reading_time": 3,
+      "published_at": "2026-12-24 00:00:00",
+      "content": {
+        "intro": "Small businesses in Thane—from Wagle Estate workshops and Ghodbunder Road clinics to coaching centres and retail brands—often struggle to decide where to spend limited marketing budgets. The smartest strategy sequences high-intent fundamentals before paid amplification.",
+        "sections": [
+          {
+            "heading": "Step 1: Build a Fast, Enquiry-Ready Website",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "text": "Every ad click, Instagram bio visit, and Google Maps tap eventually lands on your website. Make sure your site loads fast on mobile, clearly explains what you offer, and makes calling or messaging on WhatsApp effortless."
+              }
+            ]
+          },
+          {
+            "heading": "Step 2: Capture High-Intent Local Searches With SEO",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "text": "Optimise your service pages and Google Business Profile so Thane customers actively searching for your services can discover you organically without paying for every click."
+              }
+            ]
+          },
+          {
+            "heading": "Step 3: Add Social Media and Google Ads Strategically",
+            "blocks": [
+              {
+                "type": "list",
+                "items": [
+                  "Use Instagram/Facebook for local brand recall and visual proof of your work.",
+                  "Use LinkedIn when targeting B2B procurement or corporate clients.",
+                  "Use tightly geo-targeted Google Search Ads when you want immediate enquiries for core services."
+                ]
+              }
+            ]
+          }
+        ],
+        "conclusion": "You do not need every channel at once. Start with a strong website and search foundation, then add social media and targeted ads matched to your real budget and buyer behaviour.",
+        "faqs": [
+          {
+            "question": "What is the best first step for a small business in Thane?",
+            "answer": "Start with a clean, mobile-friendly website paired with a verified Google Business Profile before scaling into paid ads."
+          }
+        ],
+        "internalLinks": [
+          {
+            "label": "Website Development in Thane",
+            "path": "/website-development-thane"
+          },
+          {
+            "label": "SEO Services in Thane",
+            "path": "/seo-services-thane"
+          },
+          {
+            "label": "Contact Sunmarg India",
+            "path": "/contact"
+          }
+        ],
+        "references": [
+          {
+            "label": "Google for Small Business",
+            "url": "https://smallbusiness.withgoogle.com/"
+          }
+        ],
+        "relatedSlugs": [
+          "social-media-marketing-cost-india",
+          "seo-vs-google-ads",
+          "generate-business-leads-online"
+        ]
+      }
+    },
+    {
+      "slug": "website-development-seo-navi-mumbai",
+      "title": "Website Development and SEO in Navi Mumbai: What Businesses Should Know",
+      "excerpt": "How businesses across Vashi, Turbhe, Mahape, and Taloja MIDC can structure conversion-focused websites, fast mobile performance, hosting, and SEO to win B2B enquiries.",
+      "category": "Website Development",
+      "featured_image": "/src/assets/images/industries/engineering.webp",
+      "featured_image_alt": "Website engineering and SEO optimisation for Navi Mumbai industrial and corporate firms",
+      "author": "Sunmarg India Editorial Team",
+      "seo_title": "Website Development and SEO in Navi Mumbai | SUNMARG INDIA",
+      "seo_description": "Essential guide to website development and SEO for Navi Mumbai businesses across Vashi, Turbhe, Mahape, and Taloja MIDC—covering structure, speed, hosting, and lead generation.",
+      "focus_keyword": "website development Navi Mumbai",
+      "tags": [
+        "Navi Mumbai",
+        "MIDC",
+        "Website Development",
+        "SEO"
+      ],
+      "reading_time": 3,
+      "published_at": "2026-12-24 00:00:00",
+      "content": {
+        "intro": "Navi Mumbai combines major corporate hubs in Vashi and CBD Belapur with dense industrial and manufacturing zones across Turbhe, Mahape, Rabale, and Taloja MIDC. For businesses here, a website must work as a reliable 24/7 technical catalogue and enquiry engine.",
+        "sections": [
+          {
+            "heading": "1. Structure Pages Around Real Buyer Searches",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "text": "Instead of a generic three-page brochure site, give each major product line or service its own dedicated page with clear specifications, applications, and downloadable brochures."
+              }
+            ]
+          },
+          {
+            "heading": "2. Prioritise Mobile Speed, Hosting, and Security",
+            "blocks": [
+              {
+                "type": "list",
+                "items": [
+                  "Host on reliable SSD/cloud infrastructure with automated backups and HTTPS.",
+                  "Compress product images to WebP so pages load smoothly on mobile networks.",
+                  "Use custom-domain business email so quotations look trustworthy."
+                ]
+              }
+            ]
+          },
+          {
+            "heading": "3. Build Conversion-Focused Enquiry Paths",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "text": "Place concise quote forms, click-to-call numbers, and WhatsApp enquiry links clearly on every product and service page so procurement teams can contact you immediately."
+              }
+            ]
+          }
+        ],
+        "conclusion": "Combining clean website architecture, dependable hosting, and search-friendly content helps Navi Mumbai businesses turn online searches into qualified B2B enquiries.",
+        "faqs": [
+          {
+            "question": "Does Sunmarg India build websites for MIDC manufacturers in Navi Mumbai?",
+            "answer": "Yes. We design structured B2B product and capability websites tailored for industrial and manufacturing companies across Navi Mumbai."
+          }
+        ],
+        "internalLinks": [
+          {
+            "label": "Website Development in Navi Mumbai",
+            "path": "/website-development-navi-mumbai"
+          },
+          {
+            "label": "SEO Services in Navi Mumbai",
+            "path": "/seo-services-navi-mumbai"
+          },
+          {
+            "label": "Contact Us",
+            "path": "/contact"
+          }
+        ],
+        "references": [
+          {
+            "label": "web.dev — Core Web Vitals",
+            "url": "https://web.dev/articles/vitals"
+          }
+        ],
+        "relatedSlugs": [
+          "choose-website-development-company-mumbai",
+          "website-not-getting-customers",
+          "what-is-web-hosting"
+        ]
+      }
+    },
+    {
+      "slug": "online-presence-south-mumbai-vasai-virar",
+      "title": "How Businesses in South Mumbai and Vasai–Virar Can Build a Strong Online Presence",
+      "excerpt": "South Mumbai corporate offices and Vasai–Virar MSME workshops have very different buyer expectations. Here is how each can build a credible website, business email, and local search footprint.",
+      "category": "SEO & Organic Growth",
+      "featured_image": "/src/assets/images/industries/manufacturing.webp",
+      "featured_image_alt": "Businesses in South Mumbai and Vasai-Virar building digital credibility",
+      "author": "Sunmarg India Editorial Team",
+      "seo_title": "Online Presence Guide: South Mumbai & Vasai–Virar | SUNMARG INDIA",
+      "seo_description": "Practical digital presence strategies tailored for South Mumbai commercial/trading firms and Vasai–Virar MSMEs—covering websites, local SEO, business email, and hosting.",
+      "focus_keyword": "website development South Mumbai",
+      "tags": [
+        "South Mumbai",
+        "Vasai-Virar",
+        "Local SEO",
+        "Digital Presence"
+      ],
+      "reading_time": 3,
+      "published_at": "2026-12-25 00:00:00",
+      "content": {
+        "intro": "Across the Mumbai Metropolitan Region, business needs vary sharply by commercial cluster. Established trading houses and consultancies in South Mumbai face different digital expectations than growing fabrication units and MSMEs in the Vasai–Virar industrial belt—yet both benefit enormously from a structured online foundation.",
+        "sections": [
+          {
+            "heading": "What South Mumbai Businesses Need Most",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "text": "Companies in Fort, Nariman Point, Kalbadevi, Khetwadi, and Lower Parel frequently serve institutional buyers, corporate procurement teams, and export clients. Here, polished corporate design, custom-domain email (Google Workspace or Email Hosting), clear compliance credentials, and technical SEO for high-value B2B queries are paramount."
+              }
+            ]
+          },
+          {
+            "heading": "What Vasai–Virar MSMEs Need Most",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "text": "Manufacturers, machine shops, and packaging units in Vasai–Virar often rely on referrals and WhatsApp PDFs. Upgrading to a fast, mobile-friendly product showcase website, verified Google Business Profile, and clear WhatsApp/call quote buttons helps them capture buyers searching across Mumbai MMR."
+              }
+            ]
+          },
+          {
+            "heading": "Shared Foundations That Benefit Both Markets",
+            "blocks": [
+              {
+                "type": "checklist",
+                "items": [
+                  "Clear service or product pages with accurate specifications and contact details",
+                  "Dependable web hosting, SSL security, and automated backups",
+                  "Professional domain-based email instead of generic personal addresses",
+                  "Honest, consistent local search signals without keyword stuffing"
+                ]
+              }
+            ]
+          }
+        ],
+        "conclusion": "Whether you operate a corporate desk in South Mumbai or a manufacturing unit in Vasai–Virar, a fast website, professional email, and clean SEO foundation turn everyday searches into long-term business credibility.",
+        "faqs": [
+          {
+            "question": "Can Sunmarg India support both South Mumbai and Vasai–Virar clients?",
+            "answer": "Yes. Our head office is in Girgaon, South Mumbai, and we serve businesses across South Mumbai, Vasai–Virar, and Maharashtra."
+          }
+        ],
+        "internalLinks": [
+          {
+            "label": "Website Development in South Mumbai",
+            "path": "/website-development-south-mumbai"
+          },
+          {
+            "label": "Website Development in Vasai–Virar",
+            "path": "/website-development-vasai-virar"
+          },
+          {
+            "label": "SEO Services in Vasai–Virar",
+            "path": "/seo-services-vasai-virar"
+          },
+          {
+            "label": "Contact Sunmarg India",
+            "path": "/contact"
+          }
+        ],
+        "references": [
+          {
+            "label": "Google — Improve Your Local Ranking",
+            "url": "https://support.google.com/business/answer/7091"
+          }
+        ],
+        "relatedSlugs": [
+          "choose-website-development-company-mumbai",
+          "local-seo-india",
+          "professional-business-email-setup"
+        ]
+      }
+    }
+  ]
+}

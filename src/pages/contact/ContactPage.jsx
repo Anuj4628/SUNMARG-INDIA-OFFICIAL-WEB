@@ -1,4 +1,4 @@
-import { useLayoutEffect, useRef } from 'react';
+import { useEffect, useLayoutEffect, useRef, useState } from 'react';
 import gsap from 'gsap';
 import {
   ArrowDown,
@@ -20,6 +20,7 @@ import {
   contactSeo,
   whyConnectCards,
 } from '@/data/contact/contactData';
+import { phpCmsApi } from '@/services/phpCmsApi';
 import { siteConfig } from '@/config/site.config';
 import {
   buildBreadcrumbSchema,
@@ -35,6 +36,24 @@ const WHY_ICONS = {
 
 export function ContactPage() {
   const pageRef = useRef(null);
+  const [contactSettings, setContactSettings] = useState(null);
+
+  useEffect(() => {
+    let active = true;
+    phpCmsApi
+      .getContactSettings()
+      .then((res) => {
+        if (active && res?.settings) {
+          setContactSettings(res.settings);
+        }
+      })
+      .catch(() => {
+        // Fallback to static contactData when PHP API is unavailable
+      });
+    return () => {
+      active = false;
+    };
+  }, []);
 
   useLayoutEffect(() => {
     const prefersReduced = window.matchMedia(
@@ -114,14 +133,14 @@ export function ContactPage() {
               </div>
 
               <h1 className="ct-hero-stagger font-heading text-[32px] sm:text-[42px] lg:text-[48px] xl:text-[52px] font-extrabold leading-[1.06] tracking-[-0.03em] text-white">
-                {contactHeroData.heading}
+                {contactSettings?.contact_heading || contactHeroData.heading}
               </h1>
 
               <p
                 style={{ fontFamily: 'var(--font-body)' }}
                 className="ct-hero-stagger mt-4 text-[15px] sm:text-[16.5px] leading-[1.65] text-emerald-50/85 font-medium"
               >
-                {contactHeroData.description}
+                {contactSettings?.contact_description || contactHeroData.description}
               </p>
 
               <div className="ct-hero-stagger mt-6 sm:mt-7 flex flex-wrap items-center gap-3.5">
@@ -151,7 +170,7 @@ export function ContactPage() {
         </section>
 
         {/* 2. CONTACT INFORMATION CARDS */}
-        <ContactInfoCards />
+        <ContactInfoCards settings={contactSettings} />
 
         {/* 3. MAIN CONTACT & ENQUIRY SECTION (MAP + FORM) */}
         <section id="enquiry-section" className="bg-[#FAF9F5] py-16 sm:py-20">

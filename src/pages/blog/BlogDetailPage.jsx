@@ -1,4 +1,4 @@
-import { useEffect } from 'react';
+import { useEffect, useState } from 'react';
 import { Link, useParams } from 'react-router-dom';
 import { ArrowLeft, ArrowRight, Calendar, ChevronRight, Clock, User } from 'lucide-react';
 import { SeoHead } from '@/components/seo/SeoHead';
@@ -15,6 +15,8 @@ import {
   getArticleBySlug,
   getRelatedArticles,
 } from '@/data/blog/blogData';
+import { phpCmsApi } from '@/services/phpCmsApi';
+import { normalizePublicBlog } from '@/utils/normalizeBlog';
 import { ROUTE_PATHS } from '@/routes/routePaths';
 import { seoConfig } from '@/seo/seoConfig';
 import {
@@ -25,7 +27,35 @@ import {
 
 export function BlogDetailPage() {
   const { slug } = useParams();
-  const article = getArticleBySlug(slug);
+  const staticMatch = getArticleBySlug(slug);
+  const [article, setArticle] = useState(staticMatch || null);
+  const [loadingRemote, setLoadingRemote] = useState(!staticMatch);
+
+  useEffect(() => {
+    const initial = getArticleBySlug(slug);
+    setArticle(initial || null);
+    setLoadingRemote(!initial);
+
+    let active = true;
+    phpCmsApi
+      .getBlog({ slug, scope: 'public' })
+      .then((res) => {
+        if (!active) return;
+        if (res?.blog) {
+          setArticle(normalizePublicBlog(res.blog));
+        }
+      })
+      .catch(() => {
+        // Keep static fallback if available
+      })
+      .finally(() => {
+        if (active) setLoadingRemote(false);
+      });
+
+    return () => {
+      active = false;
+    };
+  }, [slug]);
 
   useEffect(() => {
     window.scrollTo(0, 0);
@@ -38,6 +68,14 @@ export function BlogDetailPage() {
       });
     }
   }, [article]);
+
+  if (loadingRemote && !article) {
+    return (
+      <div className="flex min-h-[60vh] items-center justify-center bg-[#FAF9F5] text-sm font-semibold text-[#0A5424]">
+        Loading article...
+      </div>
+    );
+  }
 
   if (!article) {
     return <NotFoundPage />;
@@ -73,6 +111,22 @@ export function BlogDetailPage() {
         },
       }),
     },
+    ...(Array.isArray(article.faqs) && article.faqs.length > 0
+      ? [
+          {
+            '@context': 'https://schema.org',
+            '@type': 'FAQPage',
+            mainEntity: article.faqs.map((faq) => ({
+              '@type': 'Question',
+              name: faq.question,
+              acceptedAnswer: {
+                '@type': 'Answer',
+                text: faq.answer,
+              },
+            })),
+          },
+        ]
+      : []),
   ];
 
   return (
@@ -82,6 +136,14 @@ export function BlogDetailPage() {
         description={article.seoDescription}
         path={canonicalPath}
         ogType="article"
+        ogImage={
+          typeof article.featuredImage?.src === 'string' &&
+          article.featuredImage.src.startsWith('http')
+            ? article.featuredImage.src
+            : typeof article.featuredImage?.src === 'string'
+              ? `${seoConfig.siteUrl}${article.featuredImage.src}`
+              : ''
+        }
         schemas={schemas}
       />
 
@@ -138,17 +200,19 @@ export function BlogDetailPage() {
           </div>
 
           {/* Featured Cover Image (LCP — eager loaded) */}
-          <div className="mt-8 overflow-hidden rounded-2xl border border-[#0A5424]/12 bg-[#E6F1EA] shadow-sm">
-            <div className="aspect-video w-full">
-              <img
-                src={article.featuredImage.src}
-                alt={article.featuredImage.alt}
-                loading="eager"
-                decoding="async"
-                className="h-full w-full object-cover"
-              />
+          {article.featuredImage?.src && (
+            <div className="mt-8 overflow-hidden rounded-2xl border border-[#0A5424]/12 bg-[#E6F1EA] shadow-sm">
+              <div className="aspect-video w-full">
+                <img
+                  src={article.featuredImage.src}
+                  alt={article.featuredImage.alt || article.title}
+                  loading="eager"
+                  decoding="async"
+                  className="h-full w-full object-cover"
+                />
+              </div>
             </div>
-          </div>
+          )}
         </div>
       </header>
 

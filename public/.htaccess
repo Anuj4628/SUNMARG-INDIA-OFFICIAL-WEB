@@ -1,18 +1,41 @@
+ErrorDocument 404 /404.html
+
 <IfModule mod_rewrite.c>
   RewriteEngine On
 
-  # Force HTTPS and canonical non-www hostname (sunmargindia.com)
-  RewriteCond %{HTTPS} !=on [OR]
+  # 1. Allow cPanel AutoSSL / Let's Encrypt validation untouched
+  RewriteRule ^\.well-known/ - [L]
+
+  # 2. Force canonical non-www hostname (sunmargindia.com)
   RewriteCond %{HTTP_HOST} ^www\.sunmargindia\.com$ [NC]
   RewriteRule ^ https://sunmargindia.com%{REQUEST_URI} [L,R=301]
 
-  # Serve existing files and directories directly (assets, sitemap.xml, robots.txt)
+  # 3. Force HTTPS safely (compatible with Apache + Engintron/Nginx proxy)
+  RewriteCond %{HTTPS} !=on
+  RewriteCond %{HTTP:X-Forwarded-Proto} !https [NC]
+  RewriteRule ^ https://sunmargindia.com%{REQUEST_URI} [L,R=301]
+
+  # 4. Serve dynamic XML sitemap and blog SEO pages from SQLite via PHP
+  RewriteRule ^sitemap\.xml$ /api/seo/sitemap.php [L]
+  RewriteRule ^api/ - [L]
+  RewriteRule ^blog/([^/]+)/?$ /api/seo/blog-page.php?slug=$1 [L,QSA]
+
+  # 5. Serve existing files, assets, and prerendered HTML directories directly
   RewriteCond %{REQUEST_FILENAME} -f [OR]
   RewriteCond %{REQUEST_FILENAME} -d
   RewriteRule ^ - [L]
 
-  # SPA fallback for React Router routes
-  RewriteRule ^ /index.html [L]
+  # 6. SPA fallback for Admin routes (never return 404 on /admin refresh)
+  RewriteRule ^admin(?:/.*)?$ /index.html [L]
+
+  # 7. Return genuine HTTP 404 for unknown paths (uses ErrorDocument 404 /404.html)
+  RewriteRule ^ - [R=404,L]
+</IfModule>
+
+<IfModule mod_headers.c>
+  <If "%{REQUEST_URI} =~ m#^/admin#">
+    Header always set X-Robots-Tag "noindex, nofollow"
+  </If>
 </IfModule>
 
 <IfModule mod_headers.c>
@@ -20,7 +43,7 @@
   Header always set X-Frame-Options "SAMEORIGIN"
   Header always set Referrer-Policy "strict-origin-when-cross-origin"
 
-  <FilesMatch "^(index\.html|sitemap\.xml|robots\.txt)$">
+  <FilesMatch "^(index\.html|404\.html|sitemap\.xml|robots\.txt)$">
     Header set Cache-Control "no-cache, no-store, must-revalidate"
   </FilesMatch>
 
