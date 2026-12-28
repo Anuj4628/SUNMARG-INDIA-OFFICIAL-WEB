@@ -21,7 +21,7 @@ import {
   TrendingUp,
   X,
 } from 'lucide-react';
-import sunmargLogo from '@/assets/images/brand/sunmarg-india-logo.jpg';
+import sunmargLogo from '@/assets/images/brand/sunmarg-india-logo.png';
 import {
   MAIN_NAV_LINKS,
   NAVBAR_CERTIFICATIONS,
