@@ -62,7 +62,7 @@ export function SlideOneLayout({ slide, reducedMotion }) {
           <EditorialImage
             image={slide.image}
             priority
-            className="w-full h-[28vh] sm:h-[36vh] lg:h-[58vh] xl:h-[62vh] max-h-[600px] object-cover"
+            className="w-full h-[28vh] sm:h-[36vh] lg:h-[58vh] xl:h-[62vh] max-h-[600px] object-cover object-center"
           />
         </div>
       </div>
