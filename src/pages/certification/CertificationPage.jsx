@@ -220,14 +220,14 @@ export function CertificationPage() {
                     className="group flex flex-col justify-between overflow-hidden border border-[#0A5424]/15 bg-[#FAF9F5] transition-all duration-300 hover:-translate-y-1.5 hover:border-[#0A5424] hover:bg-[#094C21] hover:text-white hover:shadow-xl"
                   >
                     <div>
-                      <div className="relative h-48 w-full overflow-hidden bg-white">
+                      <div className="relative h-56 w-full overflow-hidden bg-white">
                         <img
                           src={cat.image}
-                          width={1152}
-                          height={864}
+                          width={1280}
+                          height={720}
                           alt={cat.title}
                           loading="lazy"
-                          className="h-full w-full object-contain p-4 transition-transform duration-500 group-hover:scale-105"
+                          className="h-full w-full object-contain p-3 transition-transform duration-500 group-hover:scale-105"
                         />
                         <span className="absolute top-3 left-3 inline-flex h-10 w-10 items-center justify-center bg-[#062E14]/85 text-[#86EFAC]">
                           <IconComponent className="h-4.5 w-4.5" aria-hidden="true" />
