@@ -1,3 +1,5 @@
+import bharatSteelImg from '@/assets/images/portfolio/screenshots/bharat-steel.webp';
+import krestarImg from '@/assets/images/portfolio/screenshots/krestar.webp';
 import srFinanceImg from '@/assets/images/portfolio/screenshots/sr-finance.webp';
 import prayagSteelImg from '@/assets/images/portfolio/screenshots/prayag-steel.webp';
 import vedantaraImg from '@/assets/images/portfolio/screenshots/vedantara.webp';
@@ -14,6 +16,22 @@ export const portfolioSectionHeader = {
 };
 
 export const projects = [
+  {
+    title: 'BHARAT STEEL FURNITURE',
+    category: 'Steel Fabrication & Infrastructure',
+    image: bharatSteelImg,
+    width: 1280,
+    height: 691,
+    url: 'https://bharat-steel-web.vercel.app/',
+  },
+  {
+    title: 'KRESTAR INC',
+    category: 'ISO Tank & Gas Tank Solutions',
+    image: krestarImg,
+    width: 1280,
+    height: 682,
+    url: 'https://krestar.in/',
+  },
   {
     title: 'SR FINANCE',
     category: 'Finance & Loan Consultancy',
